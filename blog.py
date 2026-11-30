@@ -892,6 +892,83 @@ ARTICLES.append(dict(
 <p class="meta">Cette page est une information générale, pas un conseil juridique, fiscal, médical ni patrimonial. Non lus pour cette page : le portail pour-les-personnes-agees.gouv.fr et toute fiche officielle sur la vente en nue-propriété. Consultez votre notaire avant toute décision.</p>
 """))
 
+# ---------------------------------------------------------------- 30/11/2026
+ARTICLES.append(dict(
+    slug="maison-avec-grand-terrain-difficile-a-vendre", date="2026-11-30", cat="Vendre · Grande maison, grand terrain", read="7 min",
+    title="Maison avec grand terrain difficile à vendre : pourquoi, et que faire avant de baisser encore le prix ?",
+    seo="Maison avec grand terrain difficile à vendre : que faire ?",
+    desc="Visites sans offre, prix déjà baissé : pourquoi une maison avec grand terrain est difficile à vendre, et les options à étudier avant de baisser encore.",
+    body="""
+<p class="answer">Une maison avec grand terrain est souvent difficile à vendre pour une raison simple : son prix total dépasse le budget de la plupart des acheteurs du quartier, qui ne veulent pas payer un jardin et des pièces dont ils n'ont pas l'usage. Avant de baisser encore le prix, une question mérite d'être posée : le bien peut-il se vendre autrement, en deux lots plutôt qu'en un seul ? Cela dépend du PLU de la commune, et cela se vérifie.</p>
+
+<h2>Vous reconnaissez-vous dans cette situation ?</h2>
+<p>La maison est en vente depuis des mois. Les visiteurs la trouvent belle, ils admirent le jardin, puis ils disent : « c'est trop grand pour nous », « c'est beaucoup d'entretien », « c'est au-dessus de notre budget ». Vous avez déjà baissé le prix une fois, peut-être deux. Le mandat arrive à échéance et votre agent vous parle d'une nouvelle baisse.</p>
+<p>Ce n'est pas forcément la maison qui pose problème, ni l'agent. C'est souvent la taille du lot que vous mettez en vente.</p>
+
+<h2>Pourquoi une maison avec grand terrain est-elle difficile à vendre ?</h2>
+<p><strong>Parce que les acheteurs raisonnent en budget total, pas en prix au mètre carré.</strong> Un bien peut être affiché à un prix au m² tout à fait correct et rester hors de portée, parce que l'addition de la maison et du terrain dépasse ce que les ménages du secteur peuvent financer. Plus le montant monte, moins il y a d'acheteurs en face.</p>
+<p><strong>Parce que les ménages sont petits.</strong> Selon l'Insee, la taille moyenne des ménages est de 2,14 personnes par résidence principale en 2023, et 38,9 % des résidences principales sont occupées par une seule personne. Peu de familles cherchent six ou sept pièces.</p>
+<p><strong>Parce que les grandes maisons sont déjà plus grandes que les besoins de ceux qui y vivent.</strong> L'Insee compte 41 % des maisons individuelles en « sous-occupation très accentuée », c'est-à-dire avec au moins trois pièces de plus que les besoins théoriques du ménage ; c'est le cas de 86 % des logements de six pièces ou plus (recensement 2022). Ces maisons arriveront un jour sur le marché, face aux mêmes acheteurs.</p>
+<p><strong>Parce qu'un grand terrain est aussi une charge.</strong> Il se tond, se taille, se clôture. Beaucoup d'acheteurs le regardent comme du travail en plus, et ne veulent pas payer des mètres carrés qu'ils n'utiliseront pas.</p>
+
+<h2>Faut-il attendre que le marché remonte ?</h2>
+<p>Personne ne peut vous le promettre. La note de conjoncture des Notaires de France de juillet 2026 relevait des prix des maisons anciennes en léger recul sur un an au premier trimestre 2026 : -0,2 % en France métropolitaine, -0,4 % en Île-de-France. Elle notait aussi que les acquéreurs prennent plus de temps pour concrétiser leur projet. Nous n'avons pas pu vérifier si une note plus récente a été publiée depuis.</p>
+<p>Attendre a un coût : pendant ce temps, la maison se chauffe, s'assure, s'entretient, et une annonce qui reste longtemps en ligne finit par inquiéter ceux qui la voient.</p>
+
+<h2>Quelles sont vos options ?</h2>
+<div class="table">
+  <table>
+    <thead><tr><th>Option</th><th>Ce qu'elle apporte</th><th>Ce qu'elle coûte ou risque</th></tr></thead>
+    <tbody>
+      <tr><td>Ne rien changer</td><td>Aucune démarche</td><td>Les charges courent, l'annonce vieillit</td></tr>
+      <tr><td>Baisser le prix</td><td>Élargit le nombre d'acheteurs possibles</td><td>La baisse est entièrement pour vous, sans certitude de vendre</td></tr>
+      <tr><td>Changer la présentation ou l'agence</td><td>Utile si l'annonce ou les photos desservent le bien</td><td>Ne change rien si le blocage est la taille du lot</td></tr>
+      <tr><td>Vendre autrement : diviser</td><td>Deux biens plus petits, à des budgets plus courants</td><td>Pas possible partout ; demande des études, des autorisations et du temps</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Aucune de ces options n'est la bonne pour tout le monde. Sur la baisse de prix, voir notre article <a href="/blog/faut-il-baisser-le-prix-de-sa-maison.html">Faut-il baisser le prix de sa maison quand elle ne se vend pas ?</a></p>
+
+<h2>Peut-on vendre le terrain à part, et garder une maison plus facile à vendre ?</h2>
+<p>Parfois. L'idée est de détacher une partie du jardin pour en faire un terrain à bâtir, et de vendre la maison avec un jardin plus raisonnable. Deux biens, deux publics : une famille pour la maison, un ménage qui veut faire construire pour le terrain. Voir <a href="/division-terrain">la division de terrain</a>.</p>
+<p>Mais c'est le plan local d'urbanisme (PLU) de votre commune qui décide : distances à respecter, part du terrain qui peut être bâtie, accès à la rue, stationnement. Un grand terrain n'est pas toujours un terrain divisible. Deux démarches officielles permettent de le savoir :</p>
+<ul>
+  <li><strong>Le certificat d'urbanisme.</strong> La demande est gratuite. Le certificat d'information renseigne sur les règles applicables au terrain ; la mairie a un mois pour répondre. Le certificat opérationnel indique si un projet précis est réalisable sur la parcelle ; la mairie a deux mois. Il est valable 18 mois. Il peut être demandé par le propriétaire ou par toute personne intéressée, par exemple un agent immobilier ou un notaire (service-public.gouv.fr).</li>
+  <li><strong>La déclaration préalable.</strong> Son délai d'instruction est d'un mois à partir d'un dossier complet, en général deux mois en secteur protégé. Le maire peut encore retirer sa décision dans les trois mois s'il l'estime illégale (service-public.gouv.fr). Voir <a href="/blog/declaration-prealable-de-division.html">Déclaration préalable de division : pièces et délais</a>.</li>
+</ul>
+<p>Ces délais sont ceux de l'administration. Ils ne disent rien du temps qu'il faut pour préparer le dossier, ni de celui qu'il faut ensuite pour vendre.</p>
+
+<h2>Et si c'est la maison elle-même qui est trop grande ?</h2>
+<p>Quand le terrain ne se divise pas, la maison le peut parfois : deux logements au lieu d'un, chacun avec son entrée. Là encore, le PLU, le stationnement et les règles de construction décident. Voir <a href="/division-maison-logements">la division de maison en logements</a>.</p>
+
+<h2>Que devient mon agent immobilier ?</h2>
+<p>Il reste votre interlocuteur pour la vente. PLU Value ne vend pas et ne publie pas d'annonces : la vente est faite par une agence immobilière. Si une division est possible, votre agent a deux biens à vendre au lieu d'un seul qui stagne.</p>
+<p>Côté mandat, le ministère de la Justice rappelle que la durée est le plus souvent de trois mois irrévocables, que le mandat exclusif contient obligatoirement cette clause de trois mois, et que pour y mettre fin ensuite il faut prévenir l'agent quinze jours à l'avance par lettre recommandée avec avis de réception. Relisez votre mandat avant toute décision. Notre page <a href="/agents-immobiliers">agents immobiliers</a> explique comment nous travaillons avec eux.</p>
+
+<h2>Pourquoi ne pas le faire seul ?</h2>
+<p>Sur le papier, diviser consiste à tracer un trait sur un plan. Dans les faits, il faut lire le règlement d'urbanisme et l'interpréter, vérifier le droit (servitudes, accès, réseaux), faire dessiner un projet qui tienne sur le terrain, obtenir des devis, connaître le marché pour créer des lots qui trouvent preneur, puis payer le géomètre et les études pendant des mois avant de toucher quoi que ce soit.</p>
+<p>Mal préparée, une division peut être refusée par la mairie, ou être acceptée sans qu'aucun acheteur ne veuille du lot créé. Les frais, eux, sont dépensés. Et une maison à qui l'on a retiré trop de jardin, ou le mauvais côté du jardin, se vend moins bien qu'avant.</p>
+<p>PLU Value réunit ces métiers. Nous étudions gratuitement votre bien ; si nous retenons le projet, nous finançons les études et les démarches, et nous partageons avec vous la valeur créée au-dessus d'un prix de référence fixé au départ. Nous engageons nos propres moyens : nous avons donc le même intérêt que vous à ce que ce soit bien fait. Et quand la division n'est pas possible, nous vous le disons. Voir <a href="/notre-methode">notre méthode</a> et <a href="/nos-engagements">nos engagements</a>.</p>
+
+<h2>Questions fréquentes</h2>
+<details><summary>Pourquoi ma grande maison ne se vend-elle pas alors que le prix au m² est correct ?</summary><p>Parce que les acheteurs comparent d'abord le montant total à leur budget. Une grande maison sur un grand terrain peut être bien placée au mètre carré et dépasser quand même ce que la plupart des ménages du quartier peuvent financer.</p></details>
+<details><summary>Un grand terrain est-il toujours divisible ?</summary><p>Non. Tout dépend du PLU de la commune : distances aux limites, part du terrain constructible, accès, stationnement. Seule une étude du règlement, confirmée par un certificat d'urbanisme opérationnel, permet de le savoir pour une adresse donnée.</p></details>
+<details><summary>Combien de temps faut-il pour savoir si la mairie accepte ?</summary><p>La mairie a deux mois pour répondre à une demande de certificat d'urbanisme opérationnel. Une déclaration préalable est instruite en un mois à partir d'un dossier complet, en général deux mois en secteur protégé. Le temps de préparation du dossier s'ajoute à ces délais.</p></details>
+<details><summary>Dois-je retirer ma maison de la vente pour étudier une division ?</summary><p>Pas nécessairement. L'étude du PLU peut se faire pendant que la maison reste en vente. Parlez-en à votre agent immobilier et relisez les conditions de votre mandat avant de changer quoi que ce soit.</p></details>
+<details><summary>Qui vend les lots une fois la division faite ?</summary><p>Une agence immobilière. PLU Value ne vend pas et ne publie pas d'annonces ; son rôle est d'étudier, de financer et de conduire la division des projets qu'elle retient.</p></details>
+
+<h2>Sources</h2>
+<ol class="sources">
+  <li>Insee, « Taille des ménages », données annuelles de 1968 à 2023, paru le 25/06/2026 : https://www.insee.fr/fr/statistiques/2381486 (consulté le 30/11/2026).</li>
+  <li>Insee Première n° 2064, « Un quart des ménages vivent dans un logement en sous-occupation très accentuée », juillet 2025 : https://www.insee.fr/fr/statistiques/8606928 (consulté le 30/11/2026).</li>
+  <li>Notaires de France, note de conjoncture immobilière n° 72, juillet 2026 : https://acte3.notaires.fr/wp-content/uploads/2026/09/Note-de-conjoncture-n°72-Juillet-2026.pdf (consulté le 30/11/2026). Existence d'une note plus récente : non vérifiée.</li>
+  <li>Service-public.gouv.fr, « Certificat d'urbanisme (CU) », vérifié le 2 juillet 2025 : https://www.service-public.gouv.fr/particuliers/vosdroits/F1633 (consulté le 30/11/2026).</li>
+  <li>Service-public.gouv.fr, « Déclaration préalable de travaux (DP) », vérifié le 22 octobre 2026 : https://www.service-public.gouv.fr/particuliers/vosdroits/F17578 (consulté le 30/11/2026).</li>
+  <li>Ministère de la Justice, fiche sur le mandat de vente confié à un agent immobilier, mise à jour le 19 septembre 2025 : https://www.justice.fr/fiche/mandat-vente-on-confier-agent-immobilier (consulté le 30/11/2026).</li>
+</ol>
+<p class="meta">Cette page est une information générale, pas un conseil juridique ni fiscal. Chaque terrain est un cas particulier : consultez la mairie de votre commune et un notaire avant toute décision.</p>
+"""))
+
 SEO = {'densification-douce-pavillonnaire-commune': 'Densification douce du pavillonnaire : le rôle de la commune', 'vendre-une-partie-de-son-terrain-maison-trop-grande': 'Vendre une partie de son terrain : maison trop grande ?', 'diviser-son-terrain-champigny-sur-marne': 'Diviser son terrain à Champigny-sur-Marne : le PLU'}
 for a in ARTICLES:
     if a['slug'] in SEO: a['seo'] = SEO[a['slug']]
