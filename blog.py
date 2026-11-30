@@ -969,6 +969,86 @@ ARTICLES.append(dict(
 <p class="meta">Cette page est une information générale, pas un conseil juridique ni fiscal. Chaque terrain est un cas particulier : consultez la mairie de votre commune et un notaire avant toute décision.</p>
 """))
 
+ARTICLES.append(dict(
+    slug="diviser-son-terrain-villiers-sur-marne", date="2026-11-30", cat="Par commune · Villiers-sur-Marne", read="8 min",
+    title="Peut-on diviser son terrain à Villiers-sur-Marne ?",
+    seo="Diviser son terrain à Villiers-sur-Marne : le PLUi",
+    desc="Diviser son terrain à Villiers-sur-Marne : zone UP du PLUi, recul de 5,5 m, 8 m en fond de parcelle, emprise 40 %, pleine terre 40 %. À vérifier avant.",
+    body="""
+<p class="answer">Peut-on diviser son terrain à Villiers-sur-Marne ? Parfois. Dans la zone pavillonnaire (zone UP du PLUi), le règlement que nous avons lu ne fixe ni surface minimale ni profondeur maximale pour construire. Mais il demande 8 mètres entre la maison existante et la nouvelle limite du fond, 8 mètres entre deux maisons, 40 % du terrain en pleine terre et 40 % au plus de surface bâtie. Un terrain profond a donc plus de chances qu'un terrain court. Tout dépend de votre parcelle.</p>
+
+<h2>J'ai un grand jardin à Villiers-sur-Marne : est-ce que cela suffit ?</h2>
+<p>Le jardin est grand, la tonte prend la matinée, et le fond du terrain ne sert plus vraiment. Vous vous demandez si vous pourriez en vendre une partie.</p>
+<p>La surface seule ne répond pas à la question. À Villiers-sur-Marne, ce qui compte, c'est la profondeur du terrain, la place exacte de la maison et la largeur disponible pour un accès. Avant de parler de prix, il faut lire le règlement.</p>
+
+<h2>Quel règlement d'urbanisme s'applique à Villiers-sur-Marne ?</h2>
+<p>Villiers-sur-Marne fait partie des communes couvertes par le plan local d'urbanisme intercommunal (PLUi) de Paris Est Marne &amp; Bois. Le règlement de la zone UP que nous avons lu porte en page de garde « PLUi approuvé le 12 décembre 2023 » et « Modification simplifiée n°1 approuvée le 6 mai 2025 ».</p>
+<p>Chaque article contient un passage propre à Villiers-sur-Marne. C'est lui qu'il faut lire : les règles de <a href="/blog/diviser-son-terrain-saint-maur-des-fosses.html">Saint-Maur-des-Fossés</a> ou de <a href="/blog/diviser-son-terrain-champigny-sur-marne.html">Champigny-sur-Marne</a> ne sont pas les mêmes.</p>
+<p class="callout"><strong>Limite de cette page :</strong> nous avons lu le règlement écrit de la zone UP (version de juin 2025) le 30 novembre 2026. Nous n'avons pas pu confirmer qu'aucune modification n'est intervenue depuis, et nous n'avons lu ni le plan de zonage, ni les dispositions générales. Faites confirmer chaque règle par le service urbanisme avant toute décision.</p>
+
+<h2>Ma maison est-elle en zone pavillonnaire ?</h2>
+<p>Le règlement présente la zone UP comme celle des « secteurs pavillonnaires à préserver ». À Villiers-sur-Marne, elle comprend un secteur UPa, aux règles plus strictes. Pour connaître la zone de votre terrain, consultez le plan de zonage ou le <a href="https://www.geoportail-urbanisme.gouv.fr/" rel="noopener">Géoportail de l'urbanisme</a>.</p>
+
+<h2>Que dit le règlement de la zone UP pour diviser son terrain à Villiers-sur-Marne ?</h2>
+<div class="table">
+  <table>
+    <thead><tr><th>Ce que vous voulez savoir</th><th>Ce que dit le règlement (Villiers-sur-Marne, zone UP)</th><th>Article</th></tr></thead>
+    <tbody>
+      <tr><td>Faut-il une surface minimale ?</td><td>Nous n'en avons trouvé aucune pour Villiers-sur-Marne.</td><td>—</td></tr>
+      <tr><td>Peut-on construire au fond du terrain ?</td><td>Nous n'avons trouvé aucune profondeur maximale depuis la rue (pas de « bande constructible »), contrairement à d'autres communes du territoire.</td><td>UP.6, UP.7</td></tr>
+      <tr><td>À quelle distance de la rue ?</td><td>Recul d'au moins 5,5 m si l'ensemble des bâtiments de la parcelle, existants et projetés, ne dépasse pas 250 m² de surface de plancher. Au-delà de 250 m² : recul d'au moins la moitié de la longueur du terrain.</td><td>UP.6</td></tr>
+      <tr><td>À quelle distance des voisins, sur les côtés ?</td><td>La construction peut s'implanter sur une limite latérale. Si le terrain fait 17 m de large ou plus à l'endroit de la construction, elle se tient en retrait des limites. Retrait d'au moins 5 m s'il y a une vue directe, 2,50 m sinon.</td><td>UP.7</td></tr>
+      <tr><td>Et au fond ?</td><td>Les constructions nouvelles se tiennent à 8 m au moins de la limite de fond de parcelle.</td><td>UP.7</td></tr>
+      <tr><td>Et si je divise ?</td><td>« En cas de division d'une parcelle bâtie ou à bâtir », les constructions existantes doivent être à 8 m au moins de la nouvelle limite de fond.</td><td>UP.7</td></tr>
+      <tr><td>Entre deux maisons sur un même terrain ?</td><td>8 m au moins entre deux bâtiments qui ne se touchent pas.</td><td>UP.8</td></tr>
+      <tr><td>Quelle surface bâtie au sol ?</td><td>40 % du terrain au plus (30 % en UPa).</td><td>UP.9</td></tr>
+      <tr><td>Quelle part de jardin ?</td><td>Au moins 40 % d'espaces verts de pleine terre (50 % en UPa).</td><td>UP.14</td></tr>
+      <tr><td>Combien de places de stationnement ?</td><td>1,5 place par logement à plus de 500 m d'une gare ou d'un transport en site propre, 1 place à moins de 500 m. Les places sont en principe closes et couvertes.</td><td>UP.17</td></tr>
+      <tr><td>Quel accès ?</td><td>3 m de large au moins pour un seul logement ; 3,50 m pour plusieurs logements, jusqu'à dix places de stationnement.</td><td>UP.19</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Un point reste ouvert. Pour d'autres communes, le règlement écrit qu'il s'applique à chaque lot issu d'une division. Nous n'avons pas retrouvé cette phrase pour Villiers-sur-Marne : demandez au service urbanisme comment il calcule l'emprise et la pleine terre après une division.</p>
+
+<h2>Pourquoi tout se joue-t-il sur 8 mètres ?</h2>
+<p>Parce que cette distance revient trois fois : derrière votre maison, derrière la maison neuve, et entre deux bâtiments d'un même terrain.</p>
+<p>Exemple de calcul, qui ne vaut pour aucun terrain réel. Votre maison commence à 6 m de la rue et s'arrête à 16 m. La nouvelle limite ne peut pas passer à moins de 8 m derrière elle, soit à 24 m de la rue. Sur le lot du fond, la maison neuve doit elle-même rester à 8 m du fond. Si le terrain fait 40 m de profondeur, il reste 8 m de profondeur pour la bâtir, avant même de compter les retraits sur les côtés. S'il en fait 32, il ne reste rien.</p>
+<p>Il faut ensuite amener un accès jusqu'au lot du fond : au moins 3 m de large le long de votre maison pour un seul logement. Et la règle des 250 m² compte tous les bâtiments de la parcelle, existants et projetés : une grande maison existante peut changer le recul exigé.</p>
+
+<h2>Quelles sont mes options si mon terrain est grand ?</h2>
+<ul>
+  <li><strong>Ne rien faire.</strong> C'est un choix respectable.</li>
+  <li><strong>Vendre la maison et tout le terrain.</strong> C'est le plus simple. Si le terrain avait un potentiel, c'est l'acheteur qui en profitera.</li>
+  <li><strong>Diviser, si le règlement le permet.</strong> Vous gardez la maison et un jardin plus petit, ou vous vendez deux biens au lieu d'un. C'est plus long, et cela n'aboutit pas toujours. Voir notre page <a href="/division-terrain">division de terrain</a>.</li>
+</ul>
+
+<h2>Quelles démarches pour diviser à Villiers-sur-Marne ?</h2>
+<ol>
+  <li><strong>Demander un certificat d'urbanisme.</strong> La demande est gratuite, la mairie a deux mois pour répondre et le certificat est valable 18 mois (service-public.gouv.fr, fiche F1633).</li>
+  <li><strong>Faire dessiner la division</strong> par un géomètre-expert, avec les lots et les accès.</li>
+  <li><strong>Déposer la demande d'autorisation.</strong> Service-public.gouv.fr cite la division d'un terrain en plusieurs lots parmi les travaux soumis à déclaration préalable : un mois d'instruction, deux mois en général en secteur protégé (fiche F17578). Voir <a href="/blog/declaration-prealable-de-division.html">notre guide de la déclaration préalable de division</a>.</li>
+  <li><strong>Signer chez le notaire</strong>, qui chiffre aussi les impôts et taxes de votre cas. La vente elle-même est confiée à une agence immobilière.</li>
+</ol>
+
+<h2>Pourquoi ne pas le faire seul ?</h2>
+<p>Parce qu'à Villiers-sur-Marne, une division tient à quelques mètres et à plusieurs calculs qui se croisent. Il faut lire le règlement comme le lira l'instructeur (urbanisme, droit), placer une maison qui respecte les 8 mètres, les retraits, la pleine terre et les arbres (architecture, géomètre), chiffrer l'accès, les raccordements et les travaux, savoir ce qui se vend dans le quartier, et avancer les frais pendant des mois sans savoir si la mairie dira oui.</p>
+<p>Mal préparée, une demande peut être refusée, et les frais sont dépensés pour rien. PLU Value réunit ces métiers et commence par une étude gratuite. Pour les projets qu'elle retient, elle finance les études et les démarches et partage avec vous la valeur créée au-dessus d'un prix de référence fixé ensemble : elle a donc le même intérêt que vous à ne lancer que ce qui tient. Voir <a href="/notre-methode">notre méthode</a> et <a href="/nos-engagements">nos engagements</a>.</p>
+
+<h2>Questions fréquentes</h2>
+<details><summary>Y a-t-il une surface minimale pour diviser un terrain à Villiers-sur-Marne ?</summary><p>Nous n'avons trouvé aucune surface minimale de terrain pour Villiers-sur-Marne dans le règlement de la zone UP du PLUi (version de juin 2025). Ce sont les autres règles qui limitent la division : 8 m en fond de parcelle, 8 m entre deux bâtiments, emprise de 40 %, 40 % de pleine terre, recul de 5,5 m sur la rue.</p></details>
+<details><summary>Peut-on construire une maison au fond de son jardin à Villiers-sur-Marne ?</summary><p>Le règlement lu ne fixe pas de profondeur maximale depuis la rue. Mais la maison existante doit rester à 8 m de la nouvelle limite, la maison neuve à 8 m du fond de son terrain, et il faut un accès d'au moins 3 m de large.</p></details>
+<details><summary>PLU Value peut-elle dire si mon terrain est divisible ?</summary><p>Pas sans l'étudier. Aucune page ne peut dire qu'un terrain précis est divisible : cela dépend de sa zone, de ses dimensions, de la place de la maison et des arbres. L'étude de PLU Value est gratuite et commence par cette vérification.</p></details>
+
+<h2>Sources</h2>
+<ol class="sources">
+  <li>PLUi Paris Est Marne &amp; Bois, règlement écrit de la zone UP (pièce 5.5), page de garde « PLUi approuvé le 12 décembre 2023 – Modification simplifiée n°1 approuvée le 6 mai 2025 », passages « Villiers-sur-Marne » des articles UP.2, UP.6, UP.7, UP.8, UP.9, UP.14, UP.17 et UP.19 : https://www.parisestmarnebois.fr/sites/default/files/2025-06/5-5_PEMB-PLUi_UP-REGLEMENT.pdf (consulté le 30/11/2026).</li>
+  <li>Paris Est Marne &amp; Bois, page « Plan local d'urbanisme intercommunal » : https://www.parisestmarnebois.fr/fr/plan-local-durbanisme-intercommunal (non lue : la page n'a pas pu être ouverte le 30/11/2026).</li>
+  <li>Service-public.gouv.fr, « Certificat d'urbanisme », fiche F1633, vérifiée le 2 juillet 2025 : https://www.service-public.gouv.fr/particuliers/vosdroits/F1633 (consulté le 30/11/2026).</li>
+  <li>Service-public.gouv.fr, « Déclaration préalable de travaux (DP) », fiche F17578, vérifiée le 22 octobre 2026 : https://www.service-public.gouv.fr/particuliers/vosdroits/F17578 (consulté le 30/11/2026).</li>
+</ol>
+<p class="meta">Cette page est une information générale, pas un conseil juridique ni fiscal, et ne dit rien d'un terrain en particulier. Consultez le service urbanisme de la mairie et un notaire avant toute décision.</p>
+"""))
+
 SEO = {'densification-douce-pavillonnaire-commune': 'Densification douce du pavillonnaire : le rôle de la commune', 'vendre-une-partie-de-son-terrain-maison-trop-grande': 'Vendre une partie de son terrain : maison trop grande ?', 'diviser-son-terrain-champigny-sur-marne': 'Diviser son terrain à Champigny-sur-Marne : le PLU'}
 for a in ARTICLES:
     if a['slug'] in SEO: a['seo'] = SEO[a['slug']]
