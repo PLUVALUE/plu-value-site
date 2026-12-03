@@ -1049,6 +1049,77 @@ ARTICLES.append(dict(
 <p class="meta">Cette page est une information générale, pas un conseil juridique ni fiscal, et ne dit rien d'un terrain en particulier. Consultez le service urbanisme de la mairie et un notaire avant toute décision.</p>
 """))
 
+# ---------------------------------------------------------------- 3 décembre 2026 : brouillon du 1er décembre (agents)
+ARTICLES.append(dict(
+    slug="agent-immobilier-division-parcellaire-garder-son-client", date="2026-12-03", cat="Agents · Division parcellaire", read="7 min",
+    title="Agent immobilier : comment garder son client et vendre les lots quand un terrain est divisible ?",
+    seo="Agent immobilier : garder son client en cas de division",
+    desc="Un terrain est divisible : comment l'agent immobilier garde son client et vend les lots ? Mandat écrit, PLU, certificat d'urbanisme, étapes, sources.",
+    body="""
+<p class="answer">En proposant vous-même la division, avant qu'un autre professionnel ne le fasse, et en faisant signer un mandat écrit couvrant les lots à créer. Votre client reste votre client : la division produit plusieurs biens à vendre au lieu d'un seul, et la commission se rattache au mandat que vous détenez, signé avant la mise en relation avec l'acquéreur [1]. Reste à vérifier d'abord, auprès de la mairie, que le PLU permet la division [2].</p>
+
+<h2>Pourquoi un terrain divisible peut-il faire perdre un client à l'agent ?</h2>
+<p>Quand une maison avec grand terrain ne se vend pas, le vendeur finit souvent par écouter la première personne qui lui parle de division : un marchand de biens, un promoteur, un lotisseur, un « apporteur ». Si l'agent n'a rien proposé, le dossier lui échappe, alors que c'est lui qui avait le mandat et la confiance du vendeur. Les pages que nous avons lues sur le sujet expliquent la procédure aux particuliers ou le métier d'apporteur d'affaires ; aucune ne traite de ce que l'agent peut faire, lui, pour conserver le dossier [3][4].</p>
+<p>Pour comprendre pourquoi un mandat s'essouffle, voir <a href="/blog/agent-immobilier-mandat-qui-stagne.html">mandat qui stagne : que proposer au vendeur ?</a> et, côté vendeur, <a href="/blog/maison-avec-grand-terrain-difficile-a-vendre.html">maison avec grand terrain difficile à vendre</a>.</p>
+
+<h2>Que faut-il vérifier avant d'en parler au vendeur ?</h2>
+<p>La question n'est pas « le terrain est grand », mais « la division est-elle permise ici ». Le règlement du PLU (accès, recul, emprise, forme et taille du lot) décide, parcelle par parcelle. Pour ne pas promettre ce que la mairie refusera, deux outils existent :</p>
+<div class="table"><table>
+<thead><tr><th>Outil</th><th>À quoi il sert</th><th>Délai et validité (service-public.gouv.fr)</th></tr></thead>
+<tbody>
+<tr><td>Lecture du règlement de la zone</td><td>Premier tri : accès, retraits, emprise, taille du lot</td><td>Immédiat ; ne remplace pas la mairie</td></tr>
+<tr><td>Certificat d'urbanisme opérationnel</td><td>Interroger la mairie sur un projet précis ; il ne constitue pas une autorisation</td><td>Réponse en 2 mois, valable 18 mois [2]</td></tr>
+<tr><td>Certificat d'urbanisme d'information</td><td>Connaître les règles applicables au terrain</td><td>Réponse en 1 mois [2]</td></tr>
+</tbody></table></div>
+<p>Avec le certificat opérationnel, vous arrivez chez le vendeur avec une réponse de la mairie, pas une opinion. C'est aussi ce qui évite d'engager un géomètre pour rien. Les étapes qui suivent sont détaillées dans <a href="/blog/etapes-division-parcellaire.html">les étapes de la division parcellaire</a>.</p>
+
+<h2>Comment sécuriser sa commission sur les lots ?</h2>
+<p>Selon les fiches officielles, le mandat de vente est écrit, daté et signé, en deux exemplaires originaux. En mandat simple, le vendeur peut confier la vente à plusieurs agents et c'est celui qui réalise la vente qui perçoit les honoraires ; en mandat exclusif, un seul agent est désigné, pour une durée irrévocable de trois mois, après laquelle le vendeur peut y mettre fin [5]. L'agent n'a droit à sa commission que s'il détient un mandat écrit signé avant de mettre en relation le vendeur et l'acquéreur, et les honoraires sont payés après la signature de l'acte définitif chez le notaire [1].</p>
+<p>Concrètement, avant que la division ne soit lancée, il est prudent de prévoir par écrit, avec le vendeur : (1) que le mandat couvre la vente des lots à créer, ou qu'un avenant sera signé lot par lot ; (2) l'exclusivité éventuelle et sa durée ; (3) le prix de chaque lot, qui change forcément le prix de la maison restante. La rédaction exacte (un mandat par lot, un mandat global, une clause de répartition) relève d'un juriste : nous ne la publions pas comme modèle.</p>
+
+<h2>Un apporteur d'affaires peut-il être rémunéré sur une division ?</h2>
+<p>Un avocat spécialisé explique que le simple apport d'une affaire relève en principe de la liberté du commerce, alors que s'entremettre entre les parties pour faciliter la conclusion de la vente exige la carte professionnelle, et qu'une convention conclue sans carte serait nulle [6]. C'est une source secondaire : nous n'avons pas relu la loi du 2 janvier 1970 ni son décret d'application dans leur version actuelle. Si vous envisagez de rémunérer un tiers sur une opération de division, faites valider le cadre par un juriste avant tout engagement.</p>
+
+<h2>Qui fait quoi dans une division, et quelle place pour l'agent ?</h2>
+<div class="table"><table>
+<thead><tr><th>Intervenant</th><th>Rôle</th></tr></thead>
+<tbody>
+<tr><td>Agent immobilier</td><td>Garde la relation avec le vendeur ; détient le mandat sur la maison et sur les lots ; présente et vend</td></tr>
+<tr><td>Mairie</td><td>Répond au certificat d'urbanisme ; instruit la déclaration préalable (1 mois, en général 2 mois en secteur protégé) ou le permis d'aménager [2][7]</td></tr>
+<tr><td>Géomètre-expert</td><td>Plan de division et limites des lots</td></tr>
+<tr><td>Notaire</td><td>Acte de vente ; dit si une mention de bornage doit figurer dans l'acte (article L115-4 du code de l'urbanisme) [8]</td></tr>
+<tr><td>Acquéreur du lot</td><td>Dépose ensuite son propre permis de construire</td></tr>
+</tbody></table></div>
+<p>La formalité dépend de la division : une déclaration préalable pour détacher un lot en vue de construire sans voie ni équipement commun, un permis d'aménager si la division crée ou aménage des voies, espaces ou équipements communs [9]. Voir <a href="/blog/declaration-prealable-de-division.html">déclaration préalable de division : pièces et délais</a>.</p>
+
+<h2>Pourquoi ne pas monter la division seul, entre l'agent et le vendeur ?</h2>
+<p>Parce que le mandat ne suffit pas. Une division demande de lire le règlement d'urbanisme, de sécuriser le droit (accès, servitudes, actes), de dessiner des lots qui se vendront, de chiffrer les travaux de viabilisation, de connaître le marché des terrains du quartier, et d'avancer des frais pendant des mois avant la première vente. Mal préparée, elle peut être refusée par la mairie, ou coûter des études au vendeur sans résultat : c'est alors la relation de l'agent avec son client qui en souffre.</p>
+<p>PLU Value réunit ces métiers et étudie gratuitement ce que le bien permet. Pour les projets qu'elle retient, elle finance les études et les démarches avec ses propres moyens et partage avec le propriétaire la valeur créée au-dessus d'un prix de référence : elle a donc le même intérêt que le vendeur, et que son agent, à bien faire. PLU Value ne vend pas et ne publie pas d'annonces : la vente des lots reste le travail de l'agence. Rien n'est promis d'avance, chaque bien est étudié au cas par cas. Voir <a href="/agents-immobiliers">notre page pour les agents immobiliers</a>, <a href="/nos-engagements">nos engagements</a>, ou <a href="/deposer-un-bien">déposer un bien à étudier</a>.</p>
+
+<h2>Questions fréquentes</h2>
+<details><summary>Puis-je confier la vente des lots à un mandat distinct de celui de la maison ?</summary><p>Le mandat de vente est écrit, daté et signé. En mandat simple, le vendeur peut confier la vente à plusieurs agents et c'est celui qui réalise la vente qui perçoit les honoraires ; en mandat exclusif, un seul agent est désigné. Qu'un mandat distinct par lot soit possible dépend de la rédaction du contrat : faites-le valider par un juriste.</p></details>
+<details><summary>Qui paie la commission si le vendeur divise son terrain avec l'aide d'un tiers ?</summary><p>L'agent n'a droit à une commission que s'il a un mandat écrit signé avant la mise en relation du vendeur et de l'acquéreur, selon la fiche officielle citée en source. Si le mandat n'a pas prévu les lots à venir, la question se règle par avenant avec le vendeur, avant la division.</p></details>
+<details><summary>Le PLU peut-il bloquer la division avant que je prenne un mandat ?</summary><p>Oui. Le règlement de la zone (accès, recul, emprise, forme du lot) peut rendre une division irréalisable. Le certificat d'urbanisme opérationnel permet d'interroger la mairie sur un projet précis ; la mairie a deux mois pour répondre et le certificat est valable 18 mois, selon service-public.gouv.fr.</p></details>
+<details><summary>Un apporteur d'affaires peut-il être rémunéré sur une division ?</summary><p>Cela dépend de son rôle. Selon un avocat spécialisé que nous citons, un simple apport relève en principe de la liberté du commerce, mais s'entremettre entre les parties exige la carte professionnelle ; une convention conclue sans carte serait nulle. Nous n'avons pas relu les textes eux-mêmes : demandez un avis juridique avant de signer.</p></details>
+<details><summary>Que devient mon client si un autre professionnel se charge de la division ?</summary><p>Le risque existe si le vendeur confie la division et la vente à un tiers. C'est pourquoi il vaut mieux proposer la solution soi-même, avant qu'un autre ne le fasse, en gardant le mandat sur les lots créés.</p></details>
+<details><summary>PLU Value achète-t-elle le terrain ?</summary><p>Non. PLU Value n'achète pas et ne vend pas : elle étudie gratuitement le bien, finance les études des projets qu'elle retient, et l'agent garde son client et vend les lots. Aucun résultat n'est promis.</p></details>
+
+<h2>Sources</h2>
+<ol class="sources">
+  <li>Justice.fr, « Vente immobilière : quelles sont les obligations de l'agent immobilier envers ses clients ? », mise à jour du 12 septembre 2025 (même contenu que la fiche F2954 de service-public.gouv.fr, que nous n'avons pas ouverte directement) : https://www.justice.fr/fiche/vente-immobiliere-obligations-agent-immobilier-clients (consultée le 03/12/2026).</li>
+  <li>Service-public.gouv.fr, « Certificat d'urbanisme », fiche F1633, vérifiée le 2 juillet 2025 : https://www.service-public.gouv.fr/particuliers/vosdroits/F1633 (consultée le 03/12/2026).</li>
+  <li>SeLoger Édito, « Vente découpe et division parcellaire », février 2026 : https://edito.seloger.com/construction/terrains/vente-decoupe-division-parcellaire-etapes-regles-connaitre-vendre-une-partie (consultée le 01/12/2026).</li>
+  <li>Orpi MCH, « Apporteurs d'affaires : définition, missions, rémunération et cadre légal », mars 2026 : https://www.orpi.com/mchimmobilier/actualites/apporteurs-d-affaire-definition-missions-remuneration-et-cadre-legal (consultée le 01/12/2026).</li>
+  <li>Service-public.gouv.fr, « Quel mandat de vente peut-on confier à une agence immobilière ? », fiche F1550, vérifiée le 18 juillet 2023 : https://www.service-public.gouv.fr/particuliers/vosdroits/F1550 (consultée le 03/12/2026) ; et Justice.fr, « Mandat de vente : confier la vente à un agent immobilier », mise à jour du 19 septembre 2025 : https://www.justice.fr/fiche/mandat-vente-on-confier-agent-immobilier (consultée le 01/12/2026).</li>
+  <li>Victoris Avocat, « Apporteur d'affaires immobilier, carte T et loi Hoguet » (blog d'avocat, source secondaire) : https://www.victorisavocat.com/blog/apporteur-affaires-immobilier-carte-t-loi-hoguet (consultée le 01/12/2026).</li>
+  <li>Service-public.gouv.fr, « Déclaration préalable (DP) », fiche F17578, vérifiée le 22 octobre 2026 : https://www.service-public.gouv.fr/particuliers/vosdroits/F17578 (consultée le 01/12/2026).</li>
+  <li>Code de l'urbanisme, article L115-4 (mention du bornage dans la promesse ou l'acte de vente d'un terrain), Légifrance : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031210397 (consulté le 01/12/2026) ; son champ exact (lots de lotissement, ZAC, AFU) n'a été lu que par résumé.</li>
+  <li>Justice.fr, « Faut-il une autorisation d'urbanisme pour diviser un terrain ? » (articles R421-19 à R421-25 du code de l'urbanisme) : https://www.justice.fr/fiche/faut-autorisation-urbanisme-diviser-terrain (consultée le 01/12/2026).</li>
+</ol>
+<p class="meta">Cette page est une information générale, pas un conseil juridique. Les textes évoluent : vérifiez auprès de votre mairie, de votre notaire ou d'un avocat avant toute démarche. Limites de lecture : la loi du 2 janvier 1970 et le décret du 20 juillet 1972 n'ont pas été relus dans leur version actuelle ; les fiches F1550 et F1633 ont été relues le 03/12/2026 dans leur version traduite ; les fiches justice.fr sur le mandat et sur la division n'ont pas pu être rouvertes ce jour-là (dernière lecture le 01/12/2026).</p>
+"""))
+
+
 SEO = {'densification-douce-pavillonnaire-commune': 'Densification douce du pavillonnaire : le rôle de la commune', 'vendre-une-partie-de-son-terrain-maison-trop-grande': 'Vendre une partie de son terrain : maison trop grande ?', 'diviser-son-terrain-champigny-sur-marne': 'Diviser son terrain à Champigny-sur-Marne : le PLU'}
 for a in ARTICLES:
     if a['slug'] in SEO: a['seo'] = SEO[a['slug']]
