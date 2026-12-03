@@ -2,6 +2,7 @@ import os, shutil
 from pages2 import P, FORMS_JS
 from base import page
 import blog
+import reseau
 
 OUT = 'out'
 for f in os.listdir(OUT):
@@ -21,6 +22,7 @@ s, t, d, b, ld = blog.blog_index(); write(s, page(s, t, d, b, "", ld))
 for a in blog.ARTICLES:
     s, t, d, b, ld = blog.article_page(a); write(s, page(s, t, d, b, "", ld, og="article"))
 
+write(reseau.SLUG, page(reseau.SLUG, reseau.TITLE, reseau.DESC, reseau.BODY, reseau.SCRIPT, noindex=True))
 shutil.copyfile('parts/diagnostic.html', OUT + '/diagnostic.html'); print('diagnostic')
 
 red = """/proprietaires  /valoriser-maison-familiale  301

@@ -42,13 +42,14 @@ ORG = {"@context": "https://schema.org", "@type": "Organization", "name": "PLU V
        "parentOrganization": {"@type": "Organization", "name": "LATULIPE SAS"}}
 
 
-def page(slug, title, desc, body, script="", extra_ld=None, og="website"):
+def page(slug, title, desc, body, script="", extra_ld=None, og="website", noindex=False):
     url = "https://plu-value.fr/" + ("" if slug == "" else slug)
     cur = "/" + slug
     nav_d, nav_m = _nav(cur)
     ld = [ORG] if slug == "" else []
     if extra_ld:
         ld += extra_ld if isinstance(extra_ld, list) else [extra_ld]
+    robots = '\n<meta name="robots" content="noindex, nofollow">' if noindex else ""
     ld_html = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
     return f"""<!DOCTYPE html>
 <html lang="fr">
@@ -57,7 +58,7 @@ def page(slug, title, desc, body, script="", extra_ld=None, og="website"):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<link rel="canonical" href="{url}">
+<link rel="canonical" href="{url}">{robots}
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
