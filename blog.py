@@ -1121,6 +1121,10 @@ ARTICLES.append(dict(
 
 
 SEO = {'densification-douce-pavillonnaire-commune': 'Densification douce du pavillonnaire : le rôle de la commune', 'vendre-une-partie-de-son-terrain-maison-trop-grande': 'Vendre une partie de son terrain : maison trop grande ?', 'diviser-son-terrain-champigny-sur-marne': 'Diviser son terrain à Champigny-sur-Marne : le PLU'}
+# Titres de page des pages communes : « PLU de <commune> » en tête, c'est ce que les propriétaires tapent (3 décembre 2026).
+SEO.update({'diviser-son-terrain-champigny-sur-marne': 'PLU de Champigny-sur-Marne : peut-on diviser son terrain ?',
+            'diviser-son-terrain-saint-maur-des-fosses': 'PLU de Saint-Maur-des-Fossés : peut-on diviser son terrain ?',
+            'diviser-son-terrain-villiers-sur-marne': 'PLU de Villiers-sur-Marne : peut-on diviser son terrain ?'})
 for a in ARTICLES:
     if a['slug'] in SEO: a['seo'] = SEO[a['slug']]
 ARTICLES.sort(key=lambda a: a['date'], reverse=True)
@@ -1134,7 +1138,7 @@ ORG_LD = {"@type": "Organization", "name": "PLU Value", "url": "https://plu-valu
 
 def article_page(a):
     """Renvoie (slug, title, desc, body, ld) pour base.page()."""
-    path = f"blog/{a['slug']}.html"
+    path = f"blog/{a['slug']}"  # adresse sans .html : c'est celle que Netlify sert et vers laquelle il réécrit les liens internes
     url = "https://plu-value.fr/" + path
     others = [o for o in ARTICLES if o is not a][:3]
     cards = "".join(f'<a class="card" href="/blog/{o["slug"]}.html"><span class="k">{o["cat"]}</span><h3>{o["title"]}</h3><em>Lire l\'article →</em></a>' for o in others)
@@ -1180,7 +1184,7 @@ def blog_index():
   </section>
   <section class="dark" aria-labelledby="h-b"><h2 id="h-b">Une question sur votre bien ?</h2><p>Présentez-le nous : l'étude préalable est gratuite.</p><div class="cta"><a class="btn gold" href="/diagnostic">Faire étudier mon bien</a></div></section>"""
     ld = {"@context": "https://schema.org", "@type": "Blog", "name": "Conseils PLU Value", "url": "https://plu-value.fr/blog/",
-          "blogPost": [{"@type": "BlogPosting", "headline": a['title'], "url": f"https://plu-value.fr/blog/{a['slug']}.html", "datePublished": a['date']} for a in ARTICLES]}
+          "blogPost": [{"@type": "BlogPosting", "headline": a['title'], "url": f"https://plu-value.fr/blog/{a['slug']}", "datePublished": a['date']} for a in ARTICLES]}
     return ("blog/", "Conseils : division de terrain, PLU, vente bloquée | PLU Value",
             "Guides pratiques et sourcés sur la division de terrain, la division de maison, le PLU et les biens qui ne trouvent pas preneur.", body, ld)
 

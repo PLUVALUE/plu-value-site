@@ -39,7 +39,7 @@ open(OUT + '/robots.txt', 'w').write('User-agent: *\nAllow: /\nSitemap: https://
 main = ['', 'nos-solutions', 'valoriser-maison-familiale', 'division-maison-logements', 'division-terrain', 'succession-maison-familiale', 'agents-immobiliers', 'notaires', 'investisseurs', 'promoteurs', 'notre-methode', 'nos-engagements', 'exemples-valorisation', 'equipe', 'diagnostic', 'deposer-un-bien', 'blog/']
 x = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 for u in main: x += f'  <url><loc>https://plu-value.fr/{u}</loc><lastmod>2026-11-12</lastmod></url>\n'
-for a in blog.ARTICLES: x += f'  <url><loc>https://plu-value.fr/blog/{a["slug"]}.html</loc><lastmod>{max(a["date"], "2026-11-12")}</lastmod></url>\n'
+for a in blog.ARTICLES: x += f'  <url><loc>https://plu-value.fr/blog/{a["slug"]}</loc><lastmod>{max(a["date"], "2026-11-12")}</lastmod></url>\n'
 for u in ['mentions-legales.html', 'confidentialite.html']: x += f'  <url><loc>https://plu-value.fr/{u}</loc><lastmod>2026-11-12</lastmod></url>\n'
 open(OUT + '/sitemap.xml', 'w').write(x + '</urlset>\n')
 llms = """# PLU Value
@@ -63,7 +63,7 @@ llms = """# PLU Value
 - [Formulaires de dépôt](https://plu-value.fr/deposer-un-bien)
 
 ## Conseils
-""" + "".join(f"- [{a['title']}](https://plu-value.fr/blog/{a['slug']}.html)\n" for a in blog.ARTICLES) + """
+""" + "".join(f"- [{a['title']}](https://plu-value.fr/blog/{a['slug']})\n" for a in blog.ARTICLES) + """
 ## Contact
 - E-mail : contact@plu-value.fr
 - Téléphone et WhatsApp : 07 56 98 67 00
