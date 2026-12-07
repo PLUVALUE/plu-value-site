@@ -1120,6 +1120,176 @@ ARTICLES.append(dict(
 """))
 
 
+# ---------------------------------------------------------------- 07/12/2026
+ARTICLES.append(dict(
+    slug="net-vendeur-definition-calcul", date="2026-12-07", cat="Vendre · Net vendeur", read="8 min",
+    title="Net vendeur : définition, calcul, et ce qui le fait vraiment bouger",
+    seo="Net vendeur : définition, calcul et ce qui le change",
+    desc="Prix net vendeur : définition, calcul à partir du prix affiché, ce qui reste à payer après (prêt, impôt), et ce qui le fait bouger plus que les honoraires.",
+    body="""
+<p class="answer">Le net vendeur est le prix de vente une fois retirés les honoraires de l'agence immobilière, quand ils sont à la charge du vendeur. Ce n'est pas encore la somme qui arrive sur votre compte : le prêt en cours, la mainlevée d'hypothèque et, selon le bien, l'impôt sur la plus-value passent après. Et ce qui fait le plus bouger un net vendeur n'est pas toujours le taux d'honoraires : c'est le prix lui-même, donc aussi ce que l'on met en vente.</p>
+
+<h2>Net vendeur : quelle définition, au juste ?</h2>
+<p>Vous mettez votre maison en vente, l'agent vous parle de « net vendeur » et de « prix FAI », et vous voulez savoir une seule chose : combien vous restera-t-il ?</p>
+<p>Première surprise : nous n'avons trouvé aucune définition officielle du « net vendeur » sur les sites publics que nous avons lus (service-public.gouv.fr, DGCCRF, impots.gouv.fr, notaires.fr). C'est un terme d'usage. Les sites immobiliers le définissent comme le montant qui revient au vendeur une fois les honoraires d'agence retirés, s'ils sont à sa charge [1][2]. Le prix « FAI » (frais d'agence inclus), lui, est le prix que paie l'acheteur, honoraires compris.</p>
+<p>Dire que c'est « ce que le vendeur encaisse réellement » est un raccourci : entre le net vendeur de l'annonce et le virement du notaire, il peut rester plusieurs lignes à retirer.</p>
+
+<h2>Comment se fait le calcul du prix net vendeur ?</h2>
+<p>La formule de base est simple :</p>
+<p class="callout"><strong>Prix net vendeur = prix de vente honoraires inclus − honoraires de l'agence</strong></p>
+<p>Le piège est dans le pourcentage. Des honoraires « de 5 % » ne donnent pas le même montant selon qu'ils sont calculés sur le prix honoraires inclus ou sur le prix hors honoraires. Les deux façons de compter existent sur les sites que nous avons lus [1][2].</p>
+<div class="table"><table>
+  <thead><tr><th>Exemple : bien affiché 420 000 € honoraires inclus</th><th>Honoraires</th><th>Net vendeur</th></tr></thead>
+  <tbody>
+    <tr><td>5 % calculés sur le prix honoraires inclus</td><td>21 000 €</td><td>399 000 €</td></tr>
+    <tr><td>5 % calculés sur le prix hors honoraires</td><td>20 000 €</td><td>400 000 €</td></tr>
+  </tbody>
+</table></div>
+<p>Simple exemple de calcul : le taux de 5 % est pris au hasard. Les honoraires d'un agent immobilier ne sont pas encadrés ; le client peut les négocier à la baisse [3]. Demandez toujours le montant en euros, et lisez-le dans le mandat.</p>
+<p>Deux règles utiles à connaître :</p>
+<ul>
+  <li><strong>L'annonce dit qui paie.</strong> Si les honoraires sont à la charge du vendeur, l'agent affiche uniquement le prix de vente ; s'ils sont à la charge de l'acquéreur, il affiche le prix avec et sans les honoraires [3], et leur part en pourcentage du prix hors honoraires [4].</li>
+  <li><strong>Rien n'est dû avant la vente.</strong> Les honoraires sont versés après la signature de l'acte définitif devant le notaire [3].</li>
+</ul>
+
+<h2>Les frais de notaire sont-ils retirés du net vendeur ?</h2>
+<p>Non. Les frais d'acquisition, qu'on appelle « frais de notaire », sont en principe réglés par l'acquéreur [5]. Ils se composent surtout d'impôts et de taxes, et de la rémunération du notaire [5]. Ils ne se retirent donc pas de votre prix, mais ils pèsent sur le budget de votre acheteur.</p>
+
+<h2>Que reste-t-il vraiment après le net vendeur ?</h2>
+<p>Voici ce qui peut encore sortir du prix, selon votre situation.</p>
+<div class="table"><table>
+  <thead><tr><th>Poste</th><th>Ce que disent les sources officielles</th></tr></thead>
+  <tbody>
+    <tr><td>Diagnostics</td><td>Le vendeur doit remettre les diagnostics immobiliers à l'acheteur [6]. Ils sont commandés avant la mise en vente.</td></tr>
+    <tr><td>Prêt en cours</td><td>Le capital restant dû est remboursé à la vente. Le contrat peut prévoir des indemnités de remboursement anticipé, plafonnées par deux limites : six mois d'intérêts sur le capital remboursé, au taux moyen du prêt, et 3 % du capital restant dû. Elles ne sont pas dues dans certains cas (changement de lieu de travail, perte d'emploi subie, décès) [7].</td></tr>
+    <tr><td>Hypothèque</td><td>Si le bien est vendu avant la fin du prêt, il faut un acte de mainlevée, établi par le notaire, dont les frais sont à la charge de l'emprunteur [8].</td></tr>
+    <tr><td>Impôt sur la plus-value</td><td>La vente de la résidence principale est totalement exonérée. Pour un autre bien (résidence secondaire, logement loué, terrain), la plus-value est imposée après abattements ; le notaire la calcule, la déclare et paie l'impôt au moment de la vente [9].</td></tr>
+    <tr><td>Taxe foncière</td><td>Elle est due pour l'année entière par le propriétaire au 1er janvier. Un partage au prorata avec l'acheteur est possible, mais c'est un accord privé, écrit dans le compromis ou l'acte [10].</td></tr>
+  </tbody>
+</table></div>
+<p><strong>Exemple.</strong> Sur un net vendeur de 400 000 €, avec 60 000 € de prêt à rembourser, il reste 340 000 € avant les autres lignes. Si le contrat prévoit des indemnités, le plafond de 3 % du capital restant dû représente ici 1 800 € au plus. Demandez à votre banque un décompte de remboursement, et à votre notaire ce qui s'applique à votre bien : nous ne chiffrons aucun impôt pour un cas particulier.</p>
+
+<h2>Qu'est-ce qui fait vraiment bouger le net vendeur ?</h2>
+<p>Trois leviers, de poids très inégal.</p>
+<ul>
+  <li><strong>Les honoraires.</strong> Ils se négocient, et il faut le faire. Mais comptez : sur un bien à 400 000 €, un point d'honoraires représente 4 000 €.</li>
+  <li><strong>Le prix auquel le bien part.</strong> Sur le même bien, une baisse de 5 % représente 20 000 €. Voir <a href="/blog/faut-il-baisser-le-prix-de-sa-maison.html">Faut-il baisser le prix de sa maison quand elle ne se vend pas ?</a></li>
+  <li><strong>Ce que l'on vend.</strong> C'est le levier le moins connu. Une maison sur un grand terrain se vend en un seul lot, à un seul acheteur, qui paie rarement le fond du jardin à son prix. Selon les règles de la commune, il est parfois possible de vendre la maison d'un côté et un terrain à bâtir de l'autre, ou de créer plusieurs logements dans une grande maison. Chaque lot s'adresse alors à un budget plus courant.</li>
+</ul>
+<p>Ce troisième levier n'existe pas pour tous les biens. Il dépend du plan local d'urbanisme, de la forme du terrain, des accès, des réseaux et du marché du quartier. Et il a ses propres lignes à retirer : géomètre, études, raccordements, autorisations, délais, et une fiscalité qui peut différer de celle de la résidence principale pour le terrain détaché (à faire vérifier par le notaire). Comparer honnêtement, c'est mettre côte à côte deux nets : la vente en l'état, et la vente en plusieurs lots une fois ces frais comptés. Voir <a href="/blog/vendre-une-partie-de-son-terrain-maison-trop-grande.html">vendre une partie de son terrain</a> et notre page <a href="/division-terrain">division de terrain</a>.</p>
+
+<h2>Quelles options pour chercher un meilleur net vendeur ?</h2>
+<div class="table"><table>
+  <thead><tr><th>Option</th><th>Effet possible sur le net</th><th>Limite</th></tr></thead>
+  <tbody>
+    <tr><td>Vendre en l'état, au prix du marché</td><td>Le plus simple et le plus rapide à engager</td><td>Le terrain en trop est rarement payé à sa valeur</td></tr>
+    <tr><td>Négocier les honoraires</td><td>Quelques milliers d'euros</td><td>Ne change pas le prix auquel le bien part</td></tr>
+    <tr><td>Attendre ou afficher plus haut</td><td>Incertain</td><td>Les charges courent, et l'annonce vieillit</td></tr>
+    <tr><td>Faire étudier une vente en plusieurs lots</td><td>Peut changer le prix total, pas seulement les frais</td><td>Pas possible partout ; des frais et des mois de démarches ; aucun résultat promis</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Pourquoi ne pas le faire seul ?</h2>
+<p>Parce que savoir si un bien vaut plus en plusieurs lots demande plusieurs métiers : urbanisme, droit, architecture, devis de travaux et de raccordement, connaissance des prix du secteur, et de quoi avancer les frais pendant des mois. Mal préparée, une division peut être refusée par la mairie, ou coûter des frais sans résultat : le net vendeur baisse au lieu de monter.</p>
+<p>PLU Value réunit ces métiers. L'étude préalable est gratuite ; si la vente en l'état est la meilleure option pour vous, nous vous le disons. Pour les projets que nous retenons, nous finançons les études et les démarches, et nous partageons avec vous la valeur créée au-dessus d'un prix de référence fixé ensemble : nous avons donc le même intérêt que vous à ce que le projet aboutisse. La vente reste faite par une agence immobilière, et l'acte par votre notaire. Voir <a href="/nos-engagements">nos engagements</a> et <a href="/notre-methode">notre méthode</a>, ou <a href="/deposer-un-bien">présentez-nous votre bien</a>.</p>
+
+<h2>Questions fréquentes</h2>
+<details><summary>Quelle différence entre prix net vendeur et prix FAI ?</summary><p>Le prix FAI (frais d'agence inclus) est le prix payé par l'acheteur, honoraires compris. Le prix net vendeur est ce prix moins les honoraires de l'agence, quand ils sont à la charge du vendeur.</p></details>
+<details><summary>Le net vendeur est-il la somme que je reçois du notaire ?</summary><p>Pas forcément. Le notaire rembourse d'abord le prêt en cours s'il y en a un, règle les frais de mainlevée d'hypothèque et, pour un bien qui n'est pas la résidence principale, l'impôt sur la plus-value. Demandez-lui un décompte prévisionnel.</p></details>
+<details><summary>Peut-on négocier les honoraires de l'agence ?</summary><p>Oui. Les honoraires ne sont pas encadrés et le client peut les négocier à la baisse. Ils sont versés après la signature de l'acte définitif.</p></details>
+<details><summary>Vendre en plusieurs lots augmente-t-il toujours le net vendeur ?</summary><p>Non. Cela dépend des règles d'urbanisme, du terrain, du marché local et des frais de l'opération. Seule une étude du bien permet de comparer les deux scénarios, et aucun résultat n'est promis.</p></details>
+
+<h2>Sources</h2>
+<ol class="sources">
+  <li>SeLoger, « Que veut dire : prix net vendeur ? » (mis à jour le 3 juillet 2026) : https://edito.seloger.com/node/8688 (consulté le 07/12/2026). Source privée, citée pour l'usage du terme.</li>
+  <li>Pretto, « Prix net et prix FAI, quelles différences ? » (mis à jour le 20 novembre 2026) : https://www.pretto.fr/bien-immobilier/maison-ou-appartement/prix-net-et-prix-fai/ (consulté le 07/12/2026). Source privée, citée pour l'usage du terme.</li>
+  <li>Service-public.gouv.fr, « Vente immobilière : quelles sont les obligations de l'agent immobilier envers ses clients ? » (vérifié le 12 septembre 2025) : https://www.service-public.gouv.fr/particuliers/vosdroits/F2954 (consulté le 07/12/2026).</li>
+  <li>DGCCRF, fiche pratique « Agent immobilier » : https://www.economie.gouv.fr/dgccrf/Publications/Vie-pratique/Fiches-pratiques/Agent-immobilier (consulté le 07/12/2026). L'arrêté du 10 janvier 2017 qu'elle cite n'a pas été relu sur Légifrance.</li>
+  <li>Notaires de France, « Frais de notaire : frais d'achat immobilier » (mis à jour le 11 février 2026) : https://www.notaires.fr/fr/immobilier-fiscalite/financement/les-frais-dacquisition (consulté le 07/12/2026, copie enregistrée le 27/10/2026).</li>
+  <li>Service-public.gouv.fr, « Quels sont les diagnostics immobiliers à fournir en cas de vente d'un logement ? » (vérifié le 7 mars 2025) : https://www.service-public.gouv.fr/particuliers/vosdroits/F10798 (consulté le 07/12/2026). La page ne dit pas expressément qui les paie.</li>
+  <li>Service-public.gouv.fr, « Peut-on rembourser son crédit immobilier par anticipation ? » (vérifié le 16 septembre 2026) : https://www.service-public.gouv.fr/particuliers/vosdroits/F1669 (consulté le 07/12/2026).</li>
+  <li>Service-public.gouv.fr, « Peut-on faire lever une hypothèque ? » (vérifié le 3 janvier 2025) : https://www.service-public.gouv.fr/particuliers/vosdroits/R22315 (consulté le 07/12/2026).</li>
+  <li>Service-public.gouv.fr, « Impôt sur le revenu - Plus-value immobilière » (vérifié le 15 avril 2026) : https://www.service-public.gouv.fr/particuliers/vosdroits/F10864 (consulté le 07/12/2026).</li>
+  <li>Impots.gouv.fr, « J'ai acheté / vendu un bien immobilier cette année, dois-je payer une partie de la taxe foncière ? » (modifié le 20 juillet 2026) : https://www.impots.gouv.fr/particulier/questions/jai-achete-vendu-un-bien-immobilier-cette-annee-dois-je-payer-une-partie-de-la (consulté le 07/12/2026).</li>
+</ol>
+<p class="meta">Cette page est une information générale, pas un conseil juridique, fiscal ou financier. Les exemples chiffrés sont de simples calculs. Demandez un décompte à votre banque et à votre notaire avant toute décision.</p>
+"""))
+
+ARTICLES.append(dict(
+    slug="sortir-de-l-indivision-sans-vendre", date="2026-12-07", cat="Succession · Sortir de l'indivision", read="8 min",
+    title="Sortir de l'indivision sans vendre la maison : les solutions, et celle qu'on oublie",
+    seo="Sortir de l'indivision sans vendre : les solutions",
+    desc="Sortir de l'indivision sans vendre la maison des parents : rachat de parts, soulte, cession, partage partiel, et la piste du terrain si personne ne peut payer.",
+    body="""
+<p class="answer">Oui, on peut sortir de l'indivision sans vendre la maison : un héritier rachète la part des autres, l'un d'eux cède la sienne, ou les biens sont partagés en lots avec une compensation en argent, la soulte. Le vrai obstacle est rarement le droit : c'est l'argent pour payer les autres. Quand personne ne l'a, une piste est souvent oubliée : vérifier si le terrain permet de vendre une partie seulement, et de garder la maison.</p>
+
+<h2>L'un veut garder la maison, les autres veulent leur part : que faire ?</h2>
+<p>C'est la situation la plus courante après un décès. Votre sœur voudrait garder la maison des parents, ou vous-même y êtes attaché. Votre frère, lui, a besoin de sa part. Personne ne veut « brader », personne ne veut se fâcher, et la maison reste entre vous trois.</p>
+<p>Tant que le partage n'est pas fait, vous êtes en indivision : chacun possède une part de l'ensemble, pas une pièce ni un bout de jardin. L'indivision prend fin avec le partage, et un héritier peut demander le partage de tout ou partie des biens [1]. Sortir de l'indivision ne veut donc pas dire vendre à un inconnu. Il existe plusieurs chemins.</p>
+
+<h2>Comment sortir de l'indivision sans vendre la maison ?</h2>
+<h3>Racheter la part des autres</h3>
+<p>C'est le partage amiable le plus fréquent : la maison est attribuée à l'un des héritiers, qui verse aux autres une somme d'argent. Le ministère de la Justice l'explique ainsi : les lots peuvent être de valeur inégale, à condition de verser en compensation une somme appelée soulte [2]. Le partage amiable suppose que tous soient d'accord, et le notaire est obligatoire dès qu'il y a un bien immobilier [2].</p>
+<h3>Vendre sa propre part</h3>
+<p>Un héritier peut vendre ses droits dans l'indivision. S'il les cède à quelqu'un d'extérieur, il doit d'abord prévenir les autres par acte de commissaire de justice, avec le prix et les conditions. Les autres héritiers sont prioritaires : ils ont un mois après cette notification pour reprendre la part aux mêmes conditions. Une vente faite sans cette étape peut être annulée pendant cinq ans [1].</p>
+<h3>Partager une partie seulement</h3>
+<p>Le partage amiable peut être total ou partiel [2]. Les héritiers répartissent les lots d'un commun accord ou par tirage au sort [2]. On peut donc régler le sort d'un bien et rester en indivision sur un autre.</p>
+<h3>Demander l'attribution de la maison</h3>
+<p>Certains héritiers peuvent demander à se faire attribuer en priorité certains biens, dont le logement [2]. Les conditions dépendent de votre situation : nous ne les avons pas lues en détail dans une source officielle, voyez-les avec le notaire.</p>
+<h3>Rester ensemble, mais avec des règles</h3>
+<p>Si personne n'est pressé, une convention d'indivision organise la gestion : elle est écrite, établie par un notaire quand il y a un bien immobilier, pour cinq ans au plus renouvelables ou pour une durée indéterminée [1]. À savoir : l'héritier qui utilise seul la maison doit une indemnité aux autres, sauf s'ils en décident autrement [1].</p>
+
+<h2>Et si personne n'a de quoi racheter la part des autres ?</h2>
+<p>C'est là que la plupart des familles se retrouvent bloquées. Racheter deux tiers d'une maison de famille demande un prêt que tout le monde n'obtient pas.</p>
+<p>Il existe pourtant une question à se poser avant : <strong>le bien peut-il se diviser ?</strong> Beaucoup de maisons de famille sont posées sur un terrain plus grand que nécessaire. Selon les règles d'urbanisme de la commune, deux pistes peuvent s'ouvrir.</p>
+<ul>
+  <li><strong>Vendre une partie du terrain, garder la maison.</strong> Si un terrain à bâtir peut être détaché, sa vente peut aider à financer la soulte ou les frais de la succession. Celui qui tient à la maison la garde, avec un jardin plus petit ; les autres reçoivent de l'argent.</li>
+  <li><strong>Composer de vrais lots.</strong> Une fois le terrain divisé, ou la maison séparée en logements, il y a plusieurs biens à répartir au lieu d'un seul. Le partage en lots, que la loi prévoit déjà, devient possible en pratique.</li>
+</ul>
+<p>Rien de cela n'est automatique. Tout dépend du plan local d'urbanisme, de la forme du terrain, des accès et du marché local ; une division a ses frais et prend des mois. Nous n'affirmons jamais qu'un terrain est divisible sans l'avoir étudié. Pour comprendre les démarches, voir <a href="/blog/vendre-une-partie-de-son-terrain-maison-trop-grande.html">vendre une partie de son terrain</a> et <a href="/blog/declaration-prealable-de-division.html">la déclaration préalable de division</a>.</p>
+
+<h2>Quelles options, et que règle chacune ?</h2>
+<div class="table"><table>
+  <thead><tr><th>Option</th><th>Ce que cela règle</th><th>Ce que cela demande</th></tr></thead>
+  <tbody>
+    <tr><td>Ne rien faire</td><td>Rien à décider aujourd'hui</td><td>Les charges courent, le désaccord s'installe</td></tr>
+    <tr><td>Rachat des parts avec soulte</td><td>La maison reste dans la famille</td><td>L'accord de tous sur la valeur, et de quoi payer</td></tr>
+    <tr><td>Cession de sa part</td><td>Celui qui veut sortir sort</td><td>Un acheteur pour une part d'indivision ; priorité des autres héritiers</td></tr>
+    <tr><td>Vente de la maison entière</td><td>Chacun reçoit de l'argent</td><td>L'accord de tous, ou le tribunal ; la maison quitte la famille</td></tr>
+    <tr><td>Division, puis vente partielle ou partage en lots</td><td>Peut financer la soulte ou créer des lots à répartir</td><td>Que l'urbanisme le permette ; des études, des frais, des mois</td></tr>
+  </tbody>
+</table></div>
+<p>Si la maison est déjà en vente sans succès, lisez aussi <a href="/blog/maison-en-indivision-qui-ne-se-vend-pas.html">Maison en indivision qui ne se vend pas</a>.</p>
+
+<h2>Et si l'un des héritiers bloque tout ?</h2>
+<p>Pour vendre un bien immobilier en indivision, la décision se prend en principe à l'unanimité. Le tribunal peut toutefois autoriser la vente à la demande d'héritiers qui détiennent au moins les deux tiers des droits [1]. À défaut d'accord sur le partage, celui-ci se demande au tribunal du lieu d'ouverture de la succession, qui désigne un notaire pour les opérations [2].</p>
+<p>Une loi du 7 avril 2026 a retouché ces règles. D'après l'analyse de l'ANIL, elle maintient pour l'essentiel le droit commun (les deux tiers, avec l'accord du juge), permet à un héritier de demander au juge l'autorisation de vendre seul quand l'urgence et l'intérêt commun le justifient, et remanie le partage judiciaire ; un décret est encore attendu [3]. Nous n'avons pas pu lire le texte de la loi sur Légifrance ni la page des notaires qui la commente : avant toute démarche au tribunal, demandez à votre notaire ou à un avocat l'état exact des règles.</p>
+
+<h2>Combien coûte une sortie d'indivision ?</h2>
+<p>Nous ne publions pas de montant. Il y a les frais de l'acte notarié, et un impôt sur le partage : l'administration fiscale prélève un pourcentage de la valeur partagée [2]. Le taux lisible dans la documentation fiscale que nous avons ouverte date de 2020 ; nous ne le reprenons pas faute d'avoir pu confirmer qu'il est toujours en vigueur. Votre notaire chiffrera votre cas, ainsi que les droits de succession et l'éventuel impôt sur une vente.</p>
+
+<h2>Pourquoi ne pas le faire seuls ?</h2>
+<p>Le partage, c'est l'affaire du notaire. Mais savoir si le bien peut se diviser, et si cela vaut la peine, demande d'autres métiers : urbanisme, architecture, devis de travaux et de raccordement, connaissance des prix du secteur, et de quoi avancer les frais pendant des mois. À plusieurs héritiers, chaque étape doit en plus être décidée ensemble.</p>
+<p>Mal préparée, une division peut être refusée par la mairie ou coûter des frais sans résultat : dans une famille déjà tendue, c'est le scénario à éviter. PLU Value réunit ces métiers. L'étude préalable est gratuite, et si rien n'est réaliste nous vous le disons, avec la raison. Pour les projets que nous retenons, nous engageons nos propres moyens dans les études et les démarches : nous avons donc le même intérêt que vous à bien faire. La vente est faite par une agence immobilière, les actes par votre notaire. Voir <a href="/succession-maison-familiale">succession et maison familiale</a> et <a href="/nos-engagements">nos engagements</a>, ou <a href="/deposer-un-bien">présentez-nous le bien</a>.</p>
+
+<h2>Questions fréquentes</h2>
+<details><summary>Peut-on sortir de l'indivision sans vendre le bien ?</summary><p>Oui : par le rachat des parts par l'un des héritiers avec versement d'une soulte, par la cession de sa part, ou par un partage total ou partiel des biens. Un notaire est obligatoire dès qu'il y a un bien immobilier.</p></details>
+<details><summary>Qu'est-ce qu'une soulte ?</summary><p>C'est la somme d'argent versée en compensation quand les lots du partage sont de valeur inégale, par exemple par l'héritier qui garde la maison.</p></details>
+<details><summary>Puis-je vendre ma part à quelqu'un d'extérieur à la famille ?</summary><p>Oui, mais vous devez d'abord notifier votre projet aux autres héritiers par acte de commissaire de justice. Ils sont prioritaires et disposent d'un mois pour reprendre la part aux mêmes prix et conditions.</p></details>
+<details><summary>Mon frère habite la maison : doit-il quelque chose aux autres ?</summary><p>L'héritier qui utilise seul le bien doit verser une indemnité aux autres, sauf décision contraire de ces derniers. Le montant se discute entre vous, avec le notaire.</p></details>
+<details><summary>Vendre une partie du terrain pour payer la soulte, est-ce toujours possible ?</summary><p>Non. Cela dépend du plan local d'urbanisme, de la configuration du terrain et du marché local, et il faut l'accord des héritiers. Une étude préalable permet de le savoir avant de décider.</p></details>
+
+<h2>Sources</h2>
+<ol class="sources">
+  <li>Ministère de la Justice, « Succession : indivision entre les héritiers » (mis à jour le 16 avril 2026) : https://www.justice.fr/fiche/succession-indivision-entre-heritiers (consulté le 07/12/2026).</li>
+  <li>Ministère de la Justice, « Partage des biens de la succession » (mis à jour le 20 janvier 2025 ; la page signale la loi du 7 avril 2026 et un décret à venir) : https://www.justice.fr/fiche/partage-biens-succession (consulté le 07/12/2026).</li>
+  <li>ANIL, « Simplification de la sortie de l'indivision et gestion des successions vacantes » (à jour au 15 avril 2026), sur la loi n° 2026-248 du 7 avril 2026 : https://www.anil.org/documentation-experte/analyses-juridiques-jurisprudence/analyses-juridiques-accueil/analyses-juridiques-2026/simplification-de-la-sortie-de-lindivision-et-gestion-des-successions-vacantes/ (consulté le 07/12/2026).</li>
+  <li>Pages lues pour savoir ce qui existe déjà sur le sujet (sources privées) : PAP, « Comment ne pas vendre un bien en indivision ? » : https://www.pap.fr/patrimoine/indivision/comment-ne-pas-vendre-un-bien-en-indivision/a23230 ; SeLoger, « Comment sortir d'une indivision ? » : https://edito.seloger.com/node/18115 (consultées le 07/12/2026).</li>
+</ol>
+<p class="meta">Cette page est une information générale, pas un conseil juridique ni fiscal. Limites de lecture : les articles du Code civil (815 et suivants, 826 et suivants), la loi du 7 avril 2026 et la fiche service-public « Comment sortir de l'indivision ? » n'ont pas pu être ouverts le 07/12/2026 ; les règles citées viennent des fiches du ministère de la Justice. Consultez votre notaire avant toute décision.</p>
+"""))
+
+
 SEO = {'densification-douce-pavillonnaire-commune': 'Densification douce du pavillonnaire : le rôle de la commune', 'vendre-une-partie-de-son-terrain-maison-trop-grande': 'Vendre une partie de son terrain : maison trop grande ?', 'diviser-son-terrain-champigny-sur-marne': 'Diviser son terrain à Champigny-sur-Marne : le PLU'}
 # Titres de page des pages communes : « PLU de <commune> » en tête, c'est ce que les propriétaires tapent (3 décembre 2026).
 SEO.update({'diviser-son-terrain-champigny-sur-marne': 'PLU de Champigny-sur-Marne : peut-on diviser son terrain ?',
