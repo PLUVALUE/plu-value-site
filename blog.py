@@ -1290,6 +1290,152 @@ ARTICLES.append(dict(
 """))
 
 
+# ---------------------------------------------------------------- 10/12/2026
+ARTICLES.append(dict(
+    slug="plu-de-montreuil-diviser-son-terrain", date="2026-12-10", cat="Par commune · Montreuil", read="7 min",
+    title="Peut-on diviser son terrain à Montreuil ?",
+    seo="PLU de Montreuil : peut-on diviser son terrain ?",
+    desc="PLUi Est Ensemble à Montreuil : zone UH, règle lot par lot, emprise, pleine terre, démarches (CU, DP). Ce que dit le règlement, et ce qu'on n'a pas lu.",
+    body="""
+<p class="answer">Parfois, à condition que chaque lot créé respecte à lui seul le règlement. À Montreuil, c'est le PLUi d'Est Ensemble qui s'applique, et non plus un PLU de Montreuil communal. Dans la zone pavillonnaire UH, les règles sont « appréciées au regard de chacun des lots » : le lot qui garde la maison comme le lot détaché doivent respecter une emprise au sol maximale et une part minimale de pleine terre [1][2]. La réponse dépend donc de la zone, de la forme et de la surface de votre parcelle. Elle se vérifie avant tout achat ou toute vente.</p>
+
+<h2>PLU de Montreuil : quel document d'urbanisme s'applique ?</h2>
+<p>Ce n'est plus un plan local d'urbanisme communal. Montreuil relève du plan local d'urbanisme intercommunal (PLUi) d'Est Ensemble, adopté par le conseil de territoire le 4 février 2020 [1][2]. Est Ensemble indique que la version en vigueur date du 17 novembre 2025, et publie le dossier complet, une carte interactive et un guide d'utilisation [1]. La carte est un outil d'information : Est Ensemble précise qu'elle ne doit pas servir à instruire une autorisation, car les données ne sont pas certifiées à la parcelle [1]. Pour une décision, c'est le plan de zonage du dossier opposable ou du Géoportail de l'urbanisme qui fait foi.</p>
+<p class="callout"><strong>Limite de cette page.</strong> Nous avons lu le règlement écrit dans sa version approuvée le 4 février 2020 [2]. Le PLUi a été modifié depuis. Nous n'avons pas pu ouvrir le règlement en vigueur depuis le 17 novembre 2025, ni le plan de zonage de Montreuil. Chaque chiffre ci-dessous est à faire confirmer par le service urbanisme avant toute décision.</p>
+
+<h2>Ma maison est-elle en zone pavillonnaire (UH) ?</h2>
+<p>Le règlement définit la zone UH comme celle des « secteurs de préservation des formes urbaines existantes ». Ses tableaux citent Montreuil parmi les communes où cette zone existe [2]. D'autres zones couvrent Montreuil : un terrain n'est pas forcément en UH. Pour connaître la vôtre, ouvrez le plan de zonage sur le <a href="https://www.geoportail-urbanisme.gouv.fr/" rel="noopener">Géoportail de l'urbanisme</a> à l'adresse de la parcelle.</p>
+
+<h2>Que dit le règlement pour un terrain que l'on veut diviser ?</h2>
+<p>Deux règles de la zone UH comptent d'abord. Dans le cas d'un lotissement, ou d'une construction sur un terrain qui sera ensuite divisé, les règles de la zone sont appréciées lot par lot [2]. Et le règlement n'autorise « que d'une seule annexe par terrain ou par lot » [2].</p>
+<div class="table"><table>
+<thead><tr><th>Ce que vous voulez savoir</th><th>Ce que dit le règlement (version approuvée en 2020, zone UH)</th><th>Pour Montreuil</th></tr></thead>
+<tbody>
+<tr><td>Faut-il une surface minimale ?</td><td>Aucune trouvée dans les passages lus [2]</td><td>À confirmer en mairie</td></tr>
+<tr><td>Comment la division est-elle jugée ?</td><td>Règles de la zone appréciées au regard de chaque lot [2]</td><td>Oui, la zone UH existe à Montreuil [2]</td></tr>
+<tr><td>Combien de bâtiments annexes ?</td><td>Une seule annexe par terrain ou par lot [2]</td><td>Oui</td></tr>
+<tr><td>Quelle part du terrain peut être bâtie, quelle part doit rester en pleine terre ?</td><td>Fixé par une lettre (« indice ») lue sur le plan de zonage. Exemples de la grille : indice E, 40 % d'emprise et 40 % de pleine terre ; indice F, 30 % et 50 % ; indice G, 20 % et 60 % [2]</td><td>Lettre applicable à votre rue : non lue</td></tr>
+<tr><td>Y a-t-il une règle locale particulière ?</td><td>Une opération comptant au moins 50 % de logements locatifs sociaux ou en accession sociale peut atteindre 50 % d'emprise [2]</td><td>Règle propre à Montreuil</td></tr>
+<tr><td>Recul sur la rue, distance aux voisins, accès, stationnement ?</td><td>Non lus pour la zone UH de Montreuil</td><td>À demander à la mairie</td></tr>
+</tbody></table></div>
+<p>Le règlement ajoute que les obligations de pleine terre « ne peuvent pas être remplies autrement que par de la pleine terre », et que le coefficient de biotope, quand il existe, s'y ajoute [2]. Un pavé ou une terrasse ne comptent donc pas comme du jardin.</p>
+
+<h2>À quoi cela ressemble-t-il sur un terrain ?</h2>
+<p>Exemple de calcul, qui ne vaut pour aucun terrain réel. Prenons un terrain de 400 m² que l'on divise en deux lots de 200 m², et supposons une règle de 40 % d'emprise et 40 % de pleine terre (l'indice E de la grille). Chaque lot pourrait alors porter au plus 80 m² de constructions au sol et devrait garder au moins 80 m² de pleine terre. La maison existante doit tenir dans ces limites sur son lot, sans quoi la division bloque, même si le lot détaché est parfait.</p>
+<p>Ce raisonnement explique pourquoi la surface seule ne suffit pas : ce qui décide, c'est la lettre de votre secteur, la place de la maison sur la parcelle et ce qu'il reste de jardin une fois le terrain coupé en deux.</p>
+
+<h2>Quelles démarches pour diviser à Montreuil ?</h2>
+<ol>
+<li><strong>Vérifier la zone et lire le règlement à jour</strong> (Géoportail de l'urbanisme, dossier opposable d'Est Ensemble) [1].</li>
+<li><strong>Demander un certificat d'urbanisme opérationnel.</strong> Il indique si le terrain peut être utilisé pour le projet décrit. La mairie répond en deux mois et le certificat est valable 18 mois ; ce n'est pas une autorisation d'urbanisme [3].</li>
+<li><strong>Faire dessiner la division par un géomètre-expert</strong>, avec les lots, les limites et l'accès.</li>
+<li><strong>Déposer la demande d'autorisation.</strong> Service-public.gouv.fr cite la division d'un terrain en plusieurs lots parmi les travaux pouvant relever d'une déclaration préalable : un mois d'instruction, en général deux mois en secteur protégé, autorisation valable trois ans, qui tombe si la division n'est pas réalisée dans ce délai [4]. D'autres projets demandent un autre type d'autorisation, par exemple un permis d'aménager quand des voies ou équipements communs sont créés : la mairie vous le précisera. Détail dans <a href="/blog/declaration-prealable-de-division.html">notre article sur la déclaration préalable de division</a>.</li>
+<li><strong>Signer chez le notaire</strong>, qui chiffre aussi les impôts et taxes de votre situation.</li>
+</ol>
+<p>Le détail des étapes est dans <a href="/blog/etapes-division-parcellaire.html">les étapes d'une division parcellaire</a>. Si votre parcelle se trouve près d'un monument historique ou dans un autre secteur protégé, les délais et l'avis de l'architecte des Bâtiments de France peuvent s'ajouter : nous n'avons pas lu ces périmètres pour Montreuil.</p>
+
+<h2>Quelles sont mes options si mon terrain est grand ?</h2>
+<p>Ne rien faire reste un choix respectable. Vendre la maison avec tout son terrain est le plus simple, mais si la parcelle avait un potentiel, c'est l'acheteur qui en profitera. Diviser, si le règlement le permet, donne deux biens à vendre au lieu d'un, au prix d'un délai plus long et sans certitude de résultat. Les règles de chaque commune diffèrent : comparez avec <a href="/blog/diviser-son-terrain-saint-maur-des-fosses.html">Saint-Maur-des-Fossés</a>, où s'applique un autre règlement. Voir aussi <a href="/division-terrain">la division de terrain</a>.</p>
+
+<h2>Pourquoi ne pas le faire seul ?</h2>
+<p>Lire une grille d'indices n'est que le début. Une division demande de l'urbanisme, du droit, de l'architecture, des devis de travaux et de raccordement, une connaissance des prix du quartier, et de quoi avancer les frais pendant des mois. Mal préparée, elle peut être refusée par la mairie ou coûter des frais sans résultat : un lot trop étroit, une maison qui dépasse l'emprise permise sur son nouveau lot, un accès oublié.</p>
+<p>PLU Value réunit ces métiers. L'étude préalable est gratuite, et si rien n'est réaliste nous vous le disons, avec la raison. Dans les projets que nous retenons, nous engageons nos propres moyens : nous avons donc le même intérêt que vous à bien faire. La vente est faite par une agence immobilière. Voir <a href="/notre-methode">notre méthode</a>, ou <a href="/deposer-un-bien">présentez-nous votre bien</a>.</p>
+
+<h2>Questions fréquentes</h2>
+<details><summary>Quel document d'urbanisme s'applique à Montreuil ?</summary><p>Le PLUi d'Est Ensemble, approuvé le 4 février 2020. Est Ensemble indique que sa version en vigueur date du 17 novembre 2025.</p></details>
+<details><summary>Y a-t-il une taille minimale de terrain à Montreuil ?</summary><p>Dans la zone UH, nous n'en avons trouvé aucune dans les passages lus de la version de 2020. La contrainte vient des règles appliquées à chaque lot (emprise, pleine terre). À confirmer sur le règlement en vigueur.</p></details>
+<details><summary>Faut-il une déclaration préalable pour diviser un terrain à Montreuil ?</summary><p>Service-public.gouv.fr cite la division en plusieurs lots parmi les travaux pouvant relever d'une déclaration préalable : un mois d'instruction, deux mois en général en secteur protégé. La mairie indique la procédure applicable à votre parcelle.</p></details>
+<details><summary>Comment savoir si mon terrain est divisible avant de payer un géomètre ?</summary><p>Le certificat d'urbanisme opérationnel : réponse de la mairie en deux mois, validité 18 mois. Ce n'est pas une autorisation.</p></details>
+<details><summary>Peut-on construire une deuxième maison au fond du jardin ?</summary><p>Cela dépend de la zone, de la forme du terrain, de l'accès et des règles d'implantation, que nous n'avons pas lues pour Montreuil. Chaque lot doit en tout cas respecter à lui seul l'emprise et la pleine terre.</p></details>
+
+<h2>Sources</h2>
+<ol class="sources">
+<li>Est Ensemble, « PLUi en vigueur » (version en vigueur depuis le 17 novembre 2025 ; adoption le 4 février 2020 ; carte interactive à titre informatif) : https://www.est-ensemble.fr/plui-approuve (consulté le 08/12/2026 ; page non rouverte le 10/12/2026).</li>
+<li>PLUi d'Est Ensemble, règlement écrit, version approuvée le 4 février 2020, zone UH (définition p. 161, règle appréciée lot par lot et annexe unique p. 165, pleine terre p. 214, disposition propre à Montreuil p. 216, grille d'indices p. 217 et suivantes), copie publiée par la ville de Bobigny : https://www.bobigny.fr/fileadmin/images/PDF/Urbanisme/5.1_Reglement_approuve.pdf (consulté le 10/12/2026). Version modifiée depuis : règlement en vigueur non lu.</li>
+<li>Service-public.gouv.fr, « Certificat d'urbanisme (CU) », fiche F1633, vérifiée le 2 juillet 2025 : https://www.service-public.gouv.fr/particuliers/vosdroits/F1633 (consulté le 10/12/2026).</li>
+<li>Service-public.gouv.fr, « Déclaration préalable (DP) », fiche F17578, vérifiée le 22 octobre 2026 : https://www.service-public.gouv.fr/particuliers/vosdroits/F17578 (consulté le 10/12/2026).</li>
+</ol>
+<p class="meta">Cette page est une information générale, pas un conseil juridique. Les textes évoluent : vérifiez auprès de votre mairie et de votre notaire avant toute démarche.</p>
+"""))
+
+ARTICLES.append(dict(
+    slug="viager-nue-propriete-vente-a-terme-comparer", date="2026-12-10", cat="Propriétaires · Viager et autres solutions", read="8 min",
+    title="Viager, nue-propriété, vente à terme : que comparer avant de signer, et la piste qu'on oublie",
+    seo="Viager, nue-propriété, vente à terme : que comparer ?",
+    desc="Viager, nue-propriété ou vente à terme : ce que vous recevez, ce que vous gardez, ce qu'il reste aux enfants. Et une autre piste : vendre une partie du terrain.",
+    body="""
+<p class="answer">Viager, nue-propriété et vente à terme ont un point commun : vous restez chez vous, mais vous vendez toute la maison. Ce qui change, c'est la façon d'être payé : une rente jusqu'au décès pour le viager, une somme en une fois pour la nue-propriété, des mensualités sur une durée fixée pour la vente à terme. Avant de signer, il existe une autre question, rarement posée : le terrain permet-il de n'en vendre qu'une partie, et de rester propriétaire de la maison ?</p>
+
+<h2>La maison est payée, la retraite est juste : faut-il vendre en viager ?</h2>
+<p>La situation est fréquente. La maison est à vous depuis longtemps. Elle vaut de l'argent, mais cet argent est dans les murs. La pension, elle, couvre mal la chaudière à changer, l'aide à domicile, ou le coup de pouce que vous aimeriez donner aux enfants. Vous ne voulez pas partir : c'est votre rue, vos voisins, votre jardin.</p>
+<p>C'est là que l'on entend parler de viager, de nue-propriété, de vente à terme. Les trois mots se ressemblent. Voici ce que disent les sources officielles, sans conseil de placement : le choix dépend de votre âge, de votre famille et de vos besoins, et se prépare avec votre notaire.</p>
+
+<h2>Viager, nue-propriété, vente à terme : quelle différence ?</h2>
+<h3>Le viager</h3>
+<p>Le viager consiste à vendre un bien en échange d'une rente versée jusqu'au décès du vendeur. Une somme payée comptant à la signature, le « bouquet », peut s'y ajouter ; elle n'est pas obligatoire. La rente peut être mensuelle, trimestrielle ou annuelle, et le notaire la calcule à partir de barèmes [1]. En viager occupé, le vendeur conserve jusqu'à son décès l'usufruit ou un droit d'usage du logement [1].</p>
+<p>Trois points à connaître. Au décès du vendeur, l'acheteur entre en possession du bien sans démarche [1] ; les héritiers n'héritent pas de la maison, puisqu'elle ne fait plus partie du patrimoine [2]. Si l'acheteur cesse de payer, une clause dite résolutoire peut permettre au vendeur de reprendre son bien [1], et le notaire inscrit une hypothèque légale du vendeur [2]. Enfin, la rente est soumise à l'impôt sur le revenu, pour une fraction seulement, qui dépend de l'âge du vendeur au premier versement [1].</p>
+<h3>La vente de la nue-propriété</h3>
+<p>Ici, vous vendez les murs mais gardez l'usufruit, c'est-à-dire « le droit d'utiliser un bien et d'en percevoir les revenus, sans en être propriétaire » [3]. Le prix est payé en une fois, comptant, quelle que soit la durée de vie du vendeur [4]. L'usufruit s'éteint au décès de son titulaire [3][4] : l'acheteur devient alors pleinement propriétaire.</p>
+<p>Pendant ce temps, l'usufruitier entretient le bien et paie la taxe foncière ; les grosses réparations reviennent au nu-propriétaire, sauf si elles viennent d'un manque d'entretien [3]. Attention : les notaires rappellent que, sans clause particulière, le nu-propriétaire ne peut pas être contraint de les faire [4]. C'est donc l'acte qui doit le prévoir.</p>
+<h3>La vente à terme</h3>
+<p>Dans une vente à terme, tout ou partie du prix est payé plus tard, par mensualités, pendant une durée écrite dans l'acte. À la différence du viager, cette durée ne dépend pas de l'âge du vendeur : elle est limitée et connue à l'avance. Si le vendeur décède avant la fin, l'acheteur continue de payer aux héritiers jusqu'au terme prévu [5]. Nous n'avons trouvé aucune fiche officielle nationale sur la vente à terme : ces éléments viennent d'une fiche de la chambre des notaires de Seine-et-Marne datée de 2018, à faire confirmer par votre notaire.</p>
+<h3>Et le prêt viager hypothécaire ?</h3>
+<p>Ce n'est pas une vente mais un prêt adossé à une hypothèque : vous restez propriétaire, et le remboursement (capital et intérêts) se fait en général au décès. Les héritiers remboursent la banque s'ils veulent garder le bien ; sinon leur responsabilité est limitée à la valeur du bien hypothéqué [6].</p>
+
+<h2>Que comparer avant de signer ?</h2>
+<div class="table"><table>
+  <thead><tr><th>Solution</th><th>Ce que vous recevez</th><th>Ce que vous gardez</th><th>Pour les enfants</th><th>Ce qui reste incertain</th></tr></thead>
+  <tbody>
+    <tr><td>Viager occupé</td><td>Une rente à vie, parfois un bouquet [1]</td><td>Le droit d'occuper le logement [1]</td><td>La maison ne fait plus partie de la succession [2]</td><td>Le total reçu, qui dépend de la durée de vie</td></tr>
+    <tr><td>Nue-propriété</td><td>Un prix payé comptant [4]</td><td>L'usufruit, jusqu'au décès [3]</td><td>La maison revient à l'acheteur au décès [4]</td><td>Qui fera les gros travaux, si l'acte ne le dit pas [4]</td></tr>
+    <tr><td>Vente à terme</td><td>Des mensualités sur une durée fixée [5]</td><td>Ce que l'acte prévoit pour l'occupation</td><td>Ils reçoivent les mensualités restantes [5]</td><td>La capacité de l'acheteur à payer jusqu'au bout</td></tr>
+    <tr><td>Prêt viager hypothécaire</td><td>Une somme prêtée [6]</td><td>La propriété de la maison [6]</td><td>Ils remboursent, ou la banque vend [6]</td><td>La dette, qui grossit avec les intérêts</td></tr>
+    <tr><td>Vendre une partie du terrain</td><td>Le prix d'un terrain, si la division est possible</td><td>La maison, en pleine propriété, avec un jardin plus petit</td><td>La maison reste dans la succession</td><td>Si l'urbanisme le permet ; des mois de démarches</td></tr>
+    <tr><td>Ne rien faire</td><td>Rien</td><td>Tout</td><td>Tout</td><td>Le besoin d'argent reste entier</td></tr>
+  </tbody>
+</table></div>
+<p>Aucune ligne n'est « la bonne ». Mais dans les trois ventes, c'est toute la maison que vous cédez.</p>
+
+<h2>Et si vous ne vendiez qu'une partie du terrain ?</h2>
+<p>Beaucoup de maisons achetées il y a trente ou quarante ans sont posées sur un terrain plus grand que nécessaire. Selon le plan local d'urbanisme de la commune, il est parfois possible d'en détacher une partie et de la vendre comme terrain à bâtir. Vous gardez la maison, sans rente à attendre ni acheteur à surveiller, et vos enfants en héritent le moment venu.</p>
+<p>Ce n'est pas possible partout, et nous n'affirmons jamais qu'un terrain est divisible sans l'avoir étudié. Tout dépend de la zone, de la forme de la parcelle, de l'accès et de ce que la maison occupe déjà. Les démarches ont leurs délais : la mairie a deux mois pour répondre à une demande de certificat d'urbanisme opérationnel [7], et l'instruction d'une déclaration préalable prend un mois, deux en général en secteur protégé [8].</p>
+<p>Un point fiscal à connaître : la vente de la résidence principale est exonérée d'impôt sur la plus-value, mais l'administration précise qu'« un terrain à bâtir ne peut pas être qualifié de dépendance immédiate et nécessaire » [9]. La vente du terrain détaché ne suit donc pas forcément le même régime. Nous ne chiffrons rien : votre notaire le fera pour votre cas.</p>
+<p>Pour aller plus loin : <a href="/blog/vendre-une-partie-de-son-terrain-maison-trop-grande.html">vendre une partie de son terrain</a>, <a href="/blog/maison-trop-grande-a-la-retraite-que-faire.html">maison trop grande à la retraite : que faire ?</a> et <a href="/blog/net-vendeur-definition-calcul.html">ce qui fait bouger le net vendeur</a>.</p>
+
+<h2>Quelles questions poser au notaire avant un viager ?</h2>
+<ul>
+  <li>Qui paiera la taxe foncière, l'entretien et les gros travaux ? Sauf précision dans l'acte, le ministère de la Justice indique que le vendeur en viager occupé paie l'entretien courant et la taxe foncière, et l'acheteur les grosses réparations [1] : c'est donc l'acte qui tranche.</li>
+  <li>La rente sera-t-elle revalorisée, et sur quel indice [1][2] ?</li>
+  <li>Que se passe-t-il si l'acheteur ne paie plus, ou si je dois quitter la maison ?</li>
+  <li>Et avant tout : mon terrain peut-il se diviser ? La réponse ne coûte rien et change la comparaison.</li>
+</ul>
+
+<h2>Pourquoi ne pas le faire seul ?</h2>
+<p>Un viager se signe chez le notaire, et c'est son métier. Savoir si un terrain peut se diviser en est un autre. Il demande de l'urbanisme, du droit, de l'architecture, des devis de travaux, une connaissance des prix du quartier, et de quoi avancer les frais pendant des mois. Mal préparée, une division peut être refusée par la mairie ou coûter des frais sans résultat.</p>
+<p>PLU Value réunit ces métiers. L'étude préalable est gratuite ; si rien n'est réaliste, nous vous le disons, avec la raison. Dans les projets que nous retenons, nous engageons nos propres moyens dans les études et les démarches : nous avons donc le même intérêt que vous à bien faire. La vente est faite par une agence immobilière, les actes par votre notaire. Voir <a href="/valoriser-maison-familiale">valoriser une maison familiale</a> et <a href="/nos-engagements">nos engagements</a>, ou <a href="/deposer-un-bien">présentez-nous votre bien</a>.</p>
+
+<h2>Questions fréquentes</h2>
+<details><summary>Quelle différence entre viager et vente à terme ?</summary><p>En viager, la rente est versée jusqu'au décès du vendeur : sa durée est inconnue. En vente à terme, les mensualités sont versées pendant une durée fixée dans l'acte, qui ne dépend pas de l'âge du vendeur ; s'il décède avant, l'acheteur continue de payer aux héritiers.</p></details>
+<details><summary>Mes enfants hériteront-ils de la maison vendue en viager ?</summary><p>Non. Selon les notaires, les héritiers du vendeur n'héritent pas du bien, puisqu'il ne fait plus partie de son patrimoine. Au décès, l'acheteur entre en possession du logement.</p></details>
+<details><summary>Que se passe-t-il si l'acheteur ne paie plus la rente ?</summary><p>L'acte peut contenir une clause résolutoire, qui autorise le vendeur à reprendre son bien si plusieurs rentes ne sont plus versées. Le notaire inscrit aussi une hypothèque légale du vendeur. Faites-vous expliquer ces clauses avant de signer.</p></details>
+<details><summary>Peut-on vendre une partie de son terrain au lieu de vendre en viager ?</summary><p>Parfois. Cela dépend du plan local d'urbanisme de la commune, de la forme du terrain et de son accès. Une étude préalable permet de le savoir avant de choisir ; aucun résultat n'est acquis d'avance.</p></details>
+
+<h2>Sources</h2>
+<ol class="sources">
+  <li>Ministère de la Justice, « Achat ou vente en viager : quelles sont les règles ? » (mis à jour le 18 août 2025) : https://www.justice.fr/fiche/achat-vente-viager-regles (consulté le 10/12/2026).</li>
+  <li>Notaires de France, « Vente et achat en viager » (mis à jour le 13 mars 2026) : https://www.notaires.fr/fr/immobilier-fiscalit%C3%A9/achat-et-vente-cas-particuliers/vente-et-achat-en-viager (consulté le 10/12/2026).</li>
+  <li>Service-public.gouv.fr, « En quoi consiste l'usufruit ? », fiche F934, vérifiée le 3 juillet 2026 : https://www.service-public.gouv.fr/particuliers/vosdroits/F934 (consulté le 10/12/2026).</li>
+  <li>119e Congrès des notaires de France, rapport, « La vente de la nue-propriété du logement » (mis à jour le 31 janvier 2023) : https://www.rapport-congresdesnotaires.fr/2023-rapport-du-119e-congres/la-vente-de-la-nue-propriete-du-logement (consulté le 10/12/2026).</li>
+  <li>Chambre des notaires de Seine-et-Marne, « Le paiement du prix » (publié le 22 octobre 2018) : https://chambre-seineetmarne.notaires.fr/fr/print/pdf/node/641 (consulté le 10/12/2026). Source ancienne, aucune fiche officielle nationale trouvée sur la vente à terme.</li>
+  <li>Service-public.gouv.fr, « Prêt viager hypothécaire », fiche F36518, vérifiée le 1er juillet 2026 : https://www.service-public.gouv.fr/particuliers/vosdroits/F36518 (consulté le 10/12/2026).</li>
+  <li>Service-public.gouv.fr, « Certificat d'urbanisme (CU) », fiche F1633, vérifiée le 2 juillet 2025 : https://www.service-public.gouv.fr/particuliers/vosdroits/F1633 (consulté le 10/12/2026).</li>
+  <li>Service-public.gouv.fr, « Déclaration préalable (DP) », fiche F17578, vérifiée le 22 octobre 2026 : https://www.service-public.gouv.fr/particuliers/vosdroits/F17578 (consulté le 10/12/2026).</li>
+  <li>Impots.gouv.fr, « J'ai cédé ma résidence principale et le terrain attenant, la plus-value est-elle exonérée ? » (modifié le 6 juillet 2026) : https://www.impots.gouv.fr/particulier/questions/jai-cede-ma-residence-principale-et-le-terrain-attenant-la-plus-value-est-elle (consulté le 10/12/2026).</li>
+</ol>
+<p class="meta">Cette page est une information générale, pas un conseil juridique, fiscal ni de placement. Limites de lecture : la fiche service-public sur le viager et les pages du ministère de l'Économie n'ont pas pu être relues le 10/12/2026 ; la répartition des charges en viager occupé vient de la fiche du ministère de la Justice. Consultez votre notaire avant toute décision.</p>
+"""))
+
+
 SEO = {'densification-douce-pavillonnaire-commune': 'Densification douce du pavillonnaire : le rôle de la commune', 'vendre-une-partie-de-son-terrain-maison-trop-grande': 'Vendre une partie de son terrain : maison trop grande ?', 'diviser-son-terrain-champigny-sur-marne': 'Diviser son terrain à Champigny-sur-Marne : le PLU'}
 # Titres de page des pages communes : « PLU de <commune> » en tête, c'est ce que les propriétaires tapent (3 décembre 2026).
 SEO.update({'diviser-son-terrain-champigny-sur-marne': 'PLU de Champigny-sur-Marne : peut-on diviser son terrain ?',
