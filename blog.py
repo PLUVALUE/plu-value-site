@@ -1435,6 +1435,80 @@ ARTICLES.append(dict(
 <p class="meta">Cette page est une information générale, pas un conseil juridique, fiscal ni de placement. Limites de lecture : la fiche service-public sur le viager et les pages du ministère de l'Économie n'ont pas pu être relues le 10/12/2026 ; la répartition des charges en viager occupé vient de la fiche du ministère de la Justice. Consultez votre notaire avant toute décision.</p>
 """))
 
+ARTICLES.append(dict(
+    slug="droits-de-succession-vendre-la-maison-pour-payer", date="2026-12-14", cat="Succession · Droits de succession", read="8 min",
+    title="Droits de succession : faut-il vendre la maison pour les payer ?",
+    seo="Droits de succession : vendre la maison pour les payer ?",
+    desc="Droits de succession à payer et une maison qui ne se vend pas vite : délais, paiement fractionné ou différé, vente totale ou d'une partie du terrain.",
+    body="""
+<p class="answer">Les droits de succession se paient en principe au dépôt de la déclaration, mais la loi prévoit des délais dans certains cas : paiement fractionné ou différé, avec intérêts et sûretés. Vendre toute la maison n'est donc pas la seule façon de payer les droits. Quand la maison est le principal bien de la succession, une autre question mérite d'être posée avant : le terrain permet-il d'en vendre seulement une partie ?</p>
+
+<h2>La maison est le seul gros bien de la succession : par où commencer ?</h2>
+<p>La situation est fréquente. Un parent est décédé. Il laisse une maison, quelques économies, parfois peu de liquidités. Les enfants héritent, apprennent qu'il y aura peut-être des droits à payer, et se demandent s'il faudra tout vendre, vite, pour payer l'État. Pendant ce temps, la maison reste vide, les charges tombent, et chacun a son avis sur le prix.</p>
+<p>Respirez : la première étape est de savoir <strong>si</strong> des droits sont dus, et combien, pour votre situation. Cela se fait avec le notaire. Nous ne chiffrons jamais un cas particulier ici ; voici seulement les règles générales que publient les administrations.</p>
+
+<h2>Quelles sont les règles générales des droits de succession entre parents et enfants ?</h2>
+<p>En ligne directe, pour un enfant, l'abattement est de 100 000 €. Il s'applique au décès de chacun des deux parents et pour chaque enfant, et l'administration tient compte de certaines donations déjà reçues [1]. Le barème est progressif et ne s'applique qu'à la part taxable après abattement : 5 % jusqu'à 8 072 €, 10 % jusqu'à 12 109 €, 15 % jusqu'à 15 932 €, 20 % jusqu'à 552 324 €, puis 30 %, 40 % et 45 % au-delà de seuils plus élevés [1].</p>
+<p>Ces chiffres sont ceux de la fiche officielle. Ils ne disent pas ce que <em>vous</em> devrez : cela dépend de la valeur de la maison, du nombre d'héritiers, des donations passées, de ce que prévoit le testament. C'est le notaire qui établit le calcul.</p>
+
+<h2>Quand faut-il déposer la déclaration, et payer ?</h2>
+<p>La déclaration de succession se dépose dans les 6 mois du décès si la personne est décédée en France, 12 mois dans les autres cas. Elle n'est pas obligatoire si l'actif brut est inférieur à 50 000 € pour les héritiers en ligne directe et le conjoint survivant, à condition qu'ils n'aient pas reçu auparavant de donation non enregistrée ou non déclarée [2]. Les droits, eux, se paient au moment du dépôt [3][4].</p>
+<p>Nous n'avons pas pu lire, sur les pages officielles ouvertes, le détail des intérêts ou pénalités en cas de retard de dépôt : demandez-le à votre notaire.</p>
+
+<h2>Peut-on payer plus tard sans vendre la maison ?</h2>
+<p>Oui, dans des conditions précises. Voici ce que disent l'administration fiscale et le ministère de la Justice :</p>
+<ul>
+<li><strong>Paiement fractionné</strong> : des versements égaux sur une période maximale d'un an après la date limite de dépôt de la déclaration ; trois ans si l'actif comprend au moins 50 % de biens non liquides, parmi lesquels les immeubles [3]. Le ministère de la Justice indique, dans le cas général, trois versements au plus sur un an, et sept au plus sur trois ans [4].</li>
+<li><strong>Paiement différé</strong> : réservé à certains cas, par exemple des biens en nue-propriété ou un droit viager d'habitation du conjoint survivant [3][4].</li>
+<li><strong>Intérêts</strong> : ils sont dus. L'administration indique 2 % pour les demandes faites depuis le 1er janvier 2026 [3]. La demande se fait au dépôt de la déclaration [3].</li>
+<li><strong>Sûretés</strong> : si l'accord est obtenu, il faut les présenter dans un délai de 4 mois ; il peut s'agir d'une hypothèque [4].</li>
+<li><strong>Solidarité</strong> : les héritiers sont solidaires du paiement des droits, et l'accord exprès de tous les héritiers est requis pour un paiement fractionné ou différé [4].</li>
+<li><strong>Retard</strong> : en cas de paiement fractionné, tout retard fait perdre le bénéfice de l'échelonnement [4].</li>
+</ul>
+<p>Autrement dit : un délai existe, mais il ne dure pas des années, il a un coût, et il demande que les héritiers soient d'accord entre eux. Si les frères et sœurs ne le sont pas, voir <a href="/blog/maison-en-indivision-qui-ne-se-vend-pas.html">la maison en indivision qui ne se vend pas</a>.</p>
+
+<h2>Quelles sont les options quand la maison est le seul bien ?</h2>
+<div class="table"><table>
+  <thead><tr><th>Option</th><th>Ce qu'elle permet</th><th>Ce qu'il faut regarder</th></tr></thead>
+  <tbody>
+    <tr><td>Payer avec les liquidités de la succession</td><td>Garder la maison</td><td>S'il y en a assez, ce que seul le notaire peut dire</td></tr>
+    <tr><td>Paiement fractionné ou différé [3][4]</td><td>Gagner du temps</td><td>Intérêts, sûretés, accord de tous, durée limitée</td></tr>
+    <tr><td>Vendre toute la maison</td><td>Récupérer le prix en une fois</td><td>Le délai de vente est incertain ; chaque héritier doit être d'accord</td></tr>
+    <tr><td>Vendre une partie du terrain</td><td>Dégager de quoi payer, et garder la maison</td><td>Possible seulement si le plan local d'urbanisme le permet ; des mois de démarches</td></tr>
+    <tr><td>Ne rien faire</td><td>Rien</td><td>Les délais courent, la maison reste vide, les charges continuent</td></tr>
+  </tbody>
+</table></div>
+<p>Aucune ligne n'est « la bonne » dans l'absolu. La dernière ligne de choix, elle, est rarement évoquée par les sites qui parlent des droits de succession.</p>
+
+<h2>Et si l'on ne vendait qu'une partie du terrain ?</h2>
+<p>Beaucoup de maisons sont posées sur un terrain plus grand que nécessaire. Selon le plan local d'urbanisme, il est parfois possible d'en détacher une partie, qui se vend comme terrain à bâtir. La vente est alors faite par une agence immobilière ; les actes passent chez le notaire.</p>
+<p>Cette piste ne règle pas tout, et nous n'affirmons jamais qu'un terrain est divisible sans l'avoir étudié. Elle a surtout un défaut de calendrier : les démarches prennent du temps. La mairie dispose de 2 mois pour traiter une demande de certificat d'urbanisme opérationnel, valable ensuite 18 mois [5]. L'instruction d'une déclaration préalable est d'un mois, et de deux mois en général en secteur protégé ; le délai ne démarre qu'avec un dossier complet [6]. Si les droits sont à payer dans les 6 mois, il faut donc se demander tôt si cette piste est réaliste, et la combiner si besoin avec un paiement fractionné.</p>
+<p>La fiscalité d'une vente de terrain détaché d'un bien hérité dépend de votre situation : nous ne la chiffrons pas, c'est l'affaire du notaire.</p>
+<p>Pour aller plus loin : <a href="/blog/vendre-la-maison-de-ses-parents-apres-un-deces.html">vendre la maison de ses parents après un décès</a> et <a href="/blog/sortir-de-l-indivision-sans-vendre.html">sortir de l'indivision sans vendre</a>.</p>
+
+<h2>Pourquoi ne pas le faire seul ?</h2>
+<p>Le calcul des droits et le choix du paiement, c'est le notaire. Mais savoir si le terrain peut se diviser, et si cela vaut la peine, demande d'autres métiers : urbanisme, droit, architecture, devis de travaux et de raccordement, connaissance du marché local, et de quoi avancer les frais pendant des mois. À plusieurs héritiers, chaque étape doit être décidée ensemble.</p>
+<p>Mal préparée, une division peut être refusée par la mairie ou coûter des frais sans résultat, avec une échéance de paiement qui, elle, continue de courir. PLU Value réunit ces métiers. L'étude préalable est gratuite, et si rien n'est réaliste nous vous le disons, avec la raison. Pour les projets que nous retenons, nous engageons nos propres moyens dans les études et les démarches : nous avons donc le même intérêt que vous à bien faire. Voir <a href="/succession-maison-familiale">succession et maison familiale</a>, <a href="/division-terrain">la division de terrain</a> et <a href="/nos-engagements">nos engagements</a>, ou <a href="/deposer-un-bien">présentez-nous le bien</a>.</p>
+
+<h2>Questions fréquentes</h2>
+<details><summary>Faut-il vendre la maison pour payer les droits de succession ?</summary><p>Pas forcément. Les droits se paient en principe au dépôt de la déclaration, mais un paiement fractionné ou différé peut être accordé dans certains cas, avec intérêts et sûretés. Le notaire dit ce qui s'applique à votre succession.</p></details>
+<details><summary>Quel est l'abattement pour un enfant ?</summary><p>100 000 € par enfant et par parent, d'après la fiche de service-public.gouv.fr vérifiée le 19 août 2026, en tenant compte de certaines donations déjà reçues.</p></details>
+<details><summary>Dans quel délai faut-il déposer la déclaration de succession ?</summary><p>6 mois à compter du décès si la personne est décédée en France, 12 mois dans les autres cas. Elle n'est pas obligatoire sous 50 000 € d'actif brut pour les héritiers en ligne directe et le conjoint survivant, sous conditions.</p></details>
+<details><summary>Tous les héritiers doivent-ils être d'accord pour étaler le paiement ?</summary><p>Oui : d'après le ministère de la Justice, l'accord exprès de tous les héritiers est requis pour un paiement différé ou fractionné, et les héritiers sont solidaires du paiement des droits.</p></details>
+<details><summary>Peut-on vendre seulement une partie du terrain pour payer les droits ?</summary><p>Parfois, selon le plan local d'urbanisme, la forme du terrain et l'accord des héritiers. Les démarches prennent des mois : une étude préalable permet de savoir avant de décider.</p></details>
+
+<h2>Sources</h2>
+<ol class="sources">
+  <li>Service-public.gouv.fr, « Quels sont les droits à payer sur une succession selon le lien avec le défunt ? », fiche F35794, vérifiée le 19 août 2026 : https://www.service-public.gouv.fr/particuliers/vosdroits/F35794 (consulté le 14/12/2026).</li>
+  <li>Impots.gouv.fr, « Dois-je faire une déclaration de succession en cas de décès d'un proche ? » (mis à jour le 30 mars 2026) : https://www.impots.gouv.fr/particulier/questions/dois-je-faire-une-declaration-de-succession-en-cas-de-deces-dun-proche (consulté le 14/12/2026).</li>
+  <li>Impots.gouv.fr, « Comment puis-je payer les droits de succession ? » (mis à jour le 22 juillet 2026) : https://www.impots.gouv.fr/particulier/questions/comment-puis-je-payer-les-droits-de-succession (consulté le 14/12/2026).</li>
+  <li>Ministère de la Justice, « Paiement des droits de succession » (mis à jour le 24 juillet 2025) : https://www.justice.fr/fiche/paiement-droits-succession (consulté le 14/12/2026).</li>
+  <li>Service-public.gouv.fr, « Certificat d'urbanisme (CU) », fiche F1633, vérifiée le 2 juillet 2025 : https://www.service-public.gouv.fr/particuliers/vosdroits/F1633 (consulté le 14/12/2026).</li>
+  <li>Service-public.gouv.fr, « Déclaration préalable (DP) », fiche F17578, vérifiée le 22 octobre 2026 : https://www.service-public.gouv.fr/particuliers/vosdroits/F17578 (consulté le 14/12/2026).</li>
+</ol>
+<p class="meta">Cette page est une information générale, pas un conseil juridique, fiscal ni de placement. Limites de lecture : la page impots.gouv.fr « comment calculer les droits de succession », le détail des intérêts de retard de dépôt et la version consolidée du Code général des impôts n'ont pas été lus ; les deux pages sur le paiement fractionné (impots.gouv.fr et justice.fr) décrivent les versements de façon un peu différente, nous citons les deux. Les droits, abattements et paiements dépendent de chaque situation : voyez votre notaire.</p>
+"""))
+
 
 SEO = {'densification-douce-pavillonnaire-commune': 'Densification douce du pavillonnaire : le rôle de la commune', 'vendre-une-partie-de-son-terrain-maison-trop-grande': 'Vendre une partie de son terrain : maison trop grande ?', 'diviser-son-terrain-champigny-sur-marne': 'Diviser son terrain à Champigny-sur-Marne : le PLU'}
 # Titres de page des pages communes : « PLU de <commune> » en tête, c'est ce que les propriétaires tapent (3 décembre 2026).
